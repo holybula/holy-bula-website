@@ -17,7 +17,7 @@ export default function AboutContent() {
             Our mission is to curate and fuel a culture of like minded individuals via specialty drinks, a comforting ambiance, and most importantly, the right people.
           </p>
           <p id="why-visit">
-            Business by day. Social by night. Settle in and get some work done, make a new connection, or come after dark and relax with friends.
+            Business by day. Social by night. Settle in and get some work done, make a new connection, or come after dark and catch up with friends.
           </p>
           <p id="who-you-meet">
             First time in or already a regular, there&apos;s room for you. The drinks bring us to the table. What we do for each other is what makes it a circle.

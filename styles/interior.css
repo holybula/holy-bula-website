@@ -17,8 +17,7 @@
   background: transparent;
 }
 
-.venue-inner .venue-masthead h1,
-.venue-inner--locations #locations-heading {
+.venue-inner .venue-masthead h1 {
   color: var(--inner-ivory);
   font-family: var(--inner-title);
   font-size: clamp(2.55rem, 8.6vw, 6.65rem);
@@ -29,7 +28,6 @@
 }
 
 .venue-inner .venue-masthead h1 em,
-.venue-inner--locations #locations-heading em,
 .venue-inner--about .venue-masthead h1 span {
   color: var(--inner-gold);
   font-family: var(--font-instrument), Georgia, serif;
@@ -38,8 +36,7 @@
   letter-spacing: -.02em;
 }
 
-.venue-inner .venue-masthead .eyebrow,
-.venue-inner--locations .eyebrow {
+.venue-inner .venue-masthead .eyebrow {
   display: flex;
   align-items: center;
   gap: 0.55rem;
@@ -47,8 +44,7 @@
   color: var(--inner-gold);
 }
 
-.venue-inner .venue-masthead .eyebrow::before,
-.venue-inner--locations .eyebrow::before {
+.venue-inner .venue-masthead .eyebrow::before {
   width: 1.25rem;
   height: 1px;
   background: currentColor;
@@ -98,35 +94,6 @@
   background: linear-gradient(125deg, #24142f, var(--inner-ink) 68%);
 }
 
-.venue-inner .venue-schedule [aria-current='date'] {
-  border-inline-start: 2px solid var(--inner-gold);
-  background: rgb(240 199 143 / 10%);
-}
-
-.venue-inner .venue-schedule li > p:first-of-type {
-  font-weight: 650;
-  letter-spacing: -0.018em;
-}
-
-.venue-inner--locations > section {
-  border: 0;
-  padding-top: var(--nav-height);
-  background: transparent;
-}
-
-.venue-inner--locations > section > .container-hb > div + div {
-  gap: clamp(0.75rem, 2.6vw, 2rem);
-}
-
-.venue-inner--locations > section > .container-hb > div + div > div {
-  border: 1px solid var(--inner-line);
-  background: var(--inner-panel);
-}
-
-.venue-inner--locations address + div {
-  border-color: var(--inner-line);
-}
-
 .venue-inner .venue-closing-panel,
 .venue-inner--about [aria-labelledby='botanicals-heading'] {
   background: linear-gradient(110deg, #281638, #1a1123 78%);
@@ -144,7 +111,7 @@
   font-size: clamp(2.35rem, 8.5vw, 6.45rem);
 }
 
-.venue-inner :is(#member-heading, #gathering-heading, #faq-contact-heading, #about-location-heading, #botanicals-heading) {
+.venue-inner :is(#member-heading, #gathering-heading, #events-private-heading, #faq-contact-heading, #about-location-heading, #botanicals-heading) {
   font-family: var(--inner-title);
   font-weight: 700;
   letter-spacing: -0.049em;

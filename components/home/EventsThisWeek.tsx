@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import { BRAND } from '@/lib/constants'
 import { FORT_LAUDERDALE_SCHEDULE } from '@/lib/events'
-import { getVenueClock } from '@/lib/locations'
+import { getTodayScheduleIndex } from '@/lib/venue-today'
 
 interface EventsThisWeekProps {
   pageMode?: boolean
@@ -14,7 +14,7 @@ export default function EventsThisWeek({ pageMode = false }: EventsThisWeekProps
   const [today, setToday] = useState<number | null>(null)
 
   useEffect(() => {
-    const updateToday = () => setToday((getVenueClock().day + 6) % 7)
+    const updateToday = () => setToday(getTodayScheduleIndex())
     updateToday()
     const interval = window.setInterval(updateToday, 60_000)
     return () => window.clearInterval(interval)
@@ -24,56 +24,46 @@ export default function EventsThisWeek({ pageMode = false }: EventsThisWeekProps
     <section
       id={pageMode ? 'weekly-schedule' : 'events'}
       aria-labelledby="weekly-schedule-heading"
-      className={pageMode ? 'scroll-mt-28' : 'lounge-week'}
+      className={pageMode ? 'lineup lineup--page scroll-mt-28' : 'lineup lineup--home'}
     >
       <div className="container-hb">
-        <div className={pageMode ? '' : 'grid items-start gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.9fr)] lg:gap-16'}>
+        <div className={pageMode ? '' : 'lineup-layout'}>
           {pageMode ? (
             <h2 id="weekly-schedule-heading" className="sr-only">Weekly schedule</h2>
           ) : (
-            <div className="lg:pt-3">
+            <div className="lineup-intro">
               <p className="eyebrow">Every week in Fort Lauderdale</p>
-              <h2 id="weekly-schedule-heading" className="text-display-lg font-normal">
-                The weekly lineup.
+              <h2 id="weekly-schedule-heading" className="lineup-title">
+                The weekly <em>lineup.</em>
               </h2>
-              <Link href="/events" className="btn-outline-gold mt-6">
-                Explore events <span aria-hidden="true" className="link-arrow" />
+              <p className="lineup-copy">Pool, tournaments, game day and happy hours: something on every day of the week.</p>
+              <Link href="/events" className="btn-outline-gold mt-7">
+                All events &amp; happy hour <span aria-hidden="true" className="link-arrow" />
               </Link>
             </div>
           )}
 
           <div>
-            <ul className="event-lines border-t border-hb-gold-border">
+            <ol className="event-lines">
               {FORT_LAUDERDALE_SCHEDULE.map((event, index) => {
                 const isToday = index === today
 
                 return (
-                  <li
-                    key={event.day}
-                    aria-current={isToday ? 'date' : undefined}
-                    className={`event-line grid grid-cols-[5.65rem_minmax(0,1fr)] items-baseline gap-x-3 border-b border-white/10 px-3 py-4 sm:grid-cols-[8rem_minmax(0,1fr)_auto] sm:px-5 sm:py-5 ${isToday ? 'bg-hb-gold-dim' : ''}`}
-                  >
-                    <div className="row-span-2 flex flex-col items-start gap-1 sm:row-span-1">
-                      <span className="text-sm text-hb-gold">{event.day}</span>
-                      {isToday && <span className="text-xs text-white/70">Today</span>}
-                    </div>
-                    <p className="text-base font-medium leading-snug text-hb-white sm:text-lg">{event.name}</p>
-                    <p className="mt-1 text-sm leading-snug text-white/70 sm:mt-0 sm:text-right">
-                      {event.time}
-                    </p>
+                  <li key={event.day} aria-current={isToday ? 'date' : undefined} className="event-line">
+                    <span className="event-day">
+                      {event.day}
+                      {isToday && <span className="event-today">Today</span>}
+                    </span>
+                    <p className="event-name">{event.name}</p>
+                    <p className="event-time">{event.time}</p>
                   </li>
                 )
               })}
-            </ul>
+            </ol>
 
-            <p className="mt-5 text-sm leading-relaxed text-white/70">
+            <p className="lineup-note">
               Follow{' '}
-              <a
-                href={BRAND.instagramUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-hb-gold underline underline-offset-4 hover:text-hb-gold-2"
-              >
+              <a href={BRAND.instagramUrl} target="_blank" rel="noopener noreferrer">
                 {BRAND.instagram}
               </a>{' '}
               for schedule updates.

@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import { BRAND } from '@/lib/constants'
-import { FORT_LAUDERDALE } from '@/lib/locations'
+import { BUSINESS_HOURS_TEXT, FORT_LAUDERDALE } from '@/lib/locations'
 
 export const metadata: Metadata = {
   title: 'Contact',
@@ -31,6 +31,10 @@ export default function ContactPage() {
               <dd className="mt-1">
                 <address className="text-sm not-italic sm:text-base">{address.full}</address>
               </dd>
+            </div>
+            <div>
+              <dt className="text-xs font-semibold uppercase tracking-[0.15em] text-[#d6ac76]">Hours</dt>
+              <dd className="mt-1 text-sm sm:text-base">Daily {BUSINESS_HOURS_TEXT}</dd>
             </div>
             <div>
               <dt className="text-xs font-semibold uppercase tracking-[0.15em] text-[#d6ac76]">Text us</dt>
