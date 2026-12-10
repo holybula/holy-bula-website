@@ -3,6 +3,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import EventsThisWeek from '@/components/home/EventsThisWeek'
 import HappyHourBar from '@/components/home/HappyHourBar'
+import { BRAND } from '@/lib/constants'
 import { FORT_LAUDERDALE } from '@/lib/locations'
 
 export const metadata: Metadata = {
@@ -48,12 +49,23 @@ export default function EventsPage() {
 
       <HappyHourBar pageMode />
 
-      <div className="container-hb flex flex-wrap items-center gap-x-6 gap-y-3 py-8">
-        <a href={FORT_LAUDERDALE.googleMapsUrl} target="_blank" rel="noopener noreferrer" className="btn-gold">
-          Get directions <span aria-hidden="true" className="link-arrow" />
-        </a>
-        <Link href="/locations" className="btn-outline">Business hours</Link>
-      </div>
+      <section className="venue-closing-panel border-y" aria-labelledby="events-private-heading">
+        <div className="container-hb grid items-end gap-7 py-12 sm:grid-cols-[1fr_auto] md:py-16">
+          <div>
+            <p className="eyebrow">Host with us</p>
+            <h2 id="events-private-heading" className="text-[clamp(2rem,4vw,3.8rem)] font-normal tracking-tight">
+              Meetups, tournaments &amp; private gatherings
+            </h2>
+            <p className="mt-4 max-w-xl text-base text-[#e1d6ca]">
+              Planning a meetup, tournament, brand night or private gathering? Email the Ascension team to discuss your event.
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-3">
+            <a href={`mailto:${BRAND.email}`} className="btn-gold">Email the team</a>
+            <Link href="/contact" className="btn-outline">Contact</Link>
+          </div>
+        </div>
+      </section>
     </main>
   )
 }

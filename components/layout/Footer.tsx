@@ -34,7 +34,7 @@ export default function Footer() {
             <div>
               <p className="eyebrow">Visit the lounge</p>
               <h2 id="visit-band-heading" className="visit-band-title">
-                {address.street}<em>, Fort Lauderdale</em>
+                {address.street} <em>Fort Lauderdale.</em>
               </h2>
               <p className="visit-band-meta">
                 Open daily {BUSINESS_HOURS_TEXT} · Happy hour {HAPPY_HOUR_WINDOWS_TEXT}, all day {HAPPY_HOUR.allDay}

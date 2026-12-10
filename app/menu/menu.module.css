@@ -675,3 +675,142 @@
   .menuPage .categoryLinks { padding-block: 0.18rem; }
   .menuPage .categoryLink { justify-content: center; border-color: transparent; }
 }
+
+/* Top-brand pass (Dec 2026): typographic price list, numbered categories, happy hour strip. Online menu only. */
+.happyStrip {
+  display: grid;
+  gap: 0.75rem 2rem;
+  margin-top: clamp(1.25rem, 3vw, 2rem);
+  padding: 1rem 1.15rem;
+  border: 1px solid rgb(240 199 143 / 30%);
+  background: linear-gradient(110deg, #2a1837, #170e20 80%);
+}
+
+.happyLabel {
+  color: var(--menu-gold);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.happyTimes { margin-top: 0.2rem; color: #f3e6ef; font-size: 0.92rem; }
+
+.happyOffers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.4rem;
+  color: #e8dde6;
+  font-size: 0.92rem;
+}
+
+.happyOffers strong { color: var(--menu-gold); font-weight: 650; }
+
+@media (min-width: 900px) {
+  .happyStrip { grid-template-columns: minmax(0, 1fr) auto; align-items: center; padding: 1.1rem 1.5rem; }
+}
+
+.menuPage .sections { counter-reset: menu-category; gap: 0; }
+
+.menuPage .categorySection {
+  counter-increment: menu-category;
+  padding-block: clamp(1.75rem, 4vw, 3.25rem);
+  border-top: 1px solid var(--menu-line);
+}
+
+.menuPage .categorySection:first-child { border-top: 0; }
+
+.menuPage .categoryHeading {
+  align-items: flex-end;
+  border-bottom: 0;
+  padding-block: 0 0.5rem;
+}
+
+.menuPage .categoryHeading h2 {
+  font-family: var(--font-instrument), Georgia, serif;
+  font-size: clamp(2.3rem, 5vw, 3.6rem);
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  line-height: 1;
+}
+
+.menuPage .categoryHeading h2::before {
+  display: block;
+  margin-bottom: 0.55rem;
+  color: var(--menu-gold);
+  font-family: var(--font-dm-sans), system-ui, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  content: counter(menu-category, decimal-leading-zero);
+}
+
+.menuPage .categorySection:target h2 { color: var(--menu-gold); }
+
+.menuPage .cards { align-items: start; gap: 0 clamp(1.5rem, 4vw, 3.5rem); padding-top: 0.5rem; }
+
+.menuPage .card {
+  border: 0;
+  border-bottom: 1px solid var(--menu-line);
+  background: transparent;
+}
+
+.menuPage .cardBody { gap: 0.5rem; padding: 1.1rem 0; }
+
+.menuPage .cardHeading > h3,
+.menuPage .photoItemHeading h3 {
+  font-size: clamp(1.1rem, 1.7vw, 1.32rem);
+  font-weight: 650;
+  letter-spacing: -0.03em;
+}
+
+.menuPage .cardHeading:not(.cardHeadingWithPhoto) > h3 {
+  display: flex;
+  flex: 1;
+  align-items: baseline;
+  gap: 0.6rem;
+  min-width: 0;
+}
+
+.menuPage .cardHeading:not(.cardHeadingWithPhoto) > h3::after,
+.menuPage .prices dt::after {
+  flex: 1;
+  min-width: 1rem;
+  border-bottom: 1px dotted rgb(240 199 143 / 38%);
+  transform: translateY(-0.28em);
+  content: '';
+}
+
+.menuPage .prices dt {
+  display: flex;
+  flex: 1;
+  align-items: baseline;
+  gap: 0.6rem;
+  min-width: 0;
+  color: #e8dde6;
+}
+
+.menuPage .price,
+.menuPage .prices dd { font-size: 0.98rem; }
+
+.menuPage .optionList { gap: 0.15rem 0; color: #cfbdcf; }
+.menuPage .optionList li { border: 0; padding: 0; }
+.menuPage .optionList li:not(:last-child)::after { margin-inline: 0.45rem; color: rgb(240 199 143 / 60%); content: '·'; }
+.menuPage .detailLabel { color: var(--menu-gold); font-size: 0.66rem; letter-spacing: 0.14em; }
+.menuPage .addOns { border-top: 0; padding-top: 0.2rem; }
+.menuPage .note { font-style: italic; }
+
+@media (min-width: 1024px) {
+  .menuPage .categorySection {
+    display: grid;
+    grid-template-columns: minmax(0, 15rem) minmax(0, 1fr);
+    column-gap: clamp(2.5rem, 5vw, 5rem);
+    align-items: start;
+  }
+
+  .menuPage .categoryHeading { position: sticky; top: calc(var(--nav-height) + 4.5rem); grid-row: span 2; padding-top: 0.9rem; }
+  .menuPage .categorySection > .cards,
+  .menuPage .categorySection > .addOns { grid-column: 2; }
+  .menuPage .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .menuPage .cards[data-card-count='1'] { grid-template-columns: minmax(0, min(100%, 30rem)); }
+}

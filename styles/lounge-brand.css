@@ -516,7 +516,7 @@
 
 @media (min-width: 1024px) {
   .visit-band-grid { grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 3rem; }
-  .visit-band-actions { justify-content: flex-end; max-width: 30rem; }
+  .visit-band-actions { justify-content: flex-end; }
 }
 
 /* ---------- Footer ---------- */
@@ -579,4 +579,58 @@
 
 @media print {
   .visit-band { display: none !important; }
+}
+
+/* ---------- /locations: good to know ---------- */
+.visit-extras { border-top: 1px solid var(--hairline); background: var(--night-2); }
+.visit-extras-title { margin-bottom: 1.5rem; font-family: var(--display-serif); font-size: clamp(2rem, 4vw, 3rem); font-style: italic; color: var(--champagne); }
+.visit-extras-grid { display: grid; gap: 1rem; }
+.visit-extra { padding: 1.4rem 1.25rem; border: 1px solid var(--hairline); background: var(--night); }
+
+.visit-extra-label {
+  margin-bottom: 0.75rem;
+  color: var(--champagne);
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+.visit-extra-lead { color: var(--ivory); font-size: 0.98rem; line-height: 1.5; }
+.visit-extra-list { margin-top: 0.75rem; border-top: 1px solid var(--hairline); }
+
+.visit-extra-list > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 0.5rem;
+  border-bottom: 1px solid var(--hairline);
+  font-size: 0.9rem;
+}
+
+.visit-extra-list dt { color: #cfbdcf; }
+.visit-extra-list dd { color: var(--ivory); font-weight: 600; text-align: right; }
+.visit-extra-links { margin-top: 0.75rem; border-top: 1px solid var(--hairline); }
+
+.visit-extra-links a {
+  display: flex;
+  min-height: 3rem;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--hairline);
+  color: var(--ivory);
+  font-family: var(--display-serif);
+  font-size: 1.45rem;
+}
+
+.visit-extra-links a:hover { color: var(--champagne); }
+.visit-extra-fine { margin-top: 0.75rem; color: #b9a8b9; font-size: 0.78rem; }
+.visit-extras-note { margin-top: 1.5rem; color: #cfbdcf; font-size: 0.9rem; }
+.visit-extras-note a { color: var(--champagne); text-decoration: underline; text-underline-offset: 4px; }
+
+@media (min-width: 900px) {
+  .visit-extras-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .visit-extra { padding: 1.75rem; }
 }

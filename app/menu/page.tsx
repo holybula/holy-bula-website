@@ -2,7 +2,9 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import { MENU_CATEGORIES } from '@/lib/menu-data'
+import { HAPPY_HOUR } from '@/lib/events'
 import { ORDER_PATH } from '@/lib/ordering'
+import { HAPPY_HOUR_WINDOWS_TEXT } from '@/lib/venue-today'
 import MenuSections from '@/components/menu/MenuSections'
 import styles from './menu.module.css'
 
@@ -27,7 +29,7 @@ export default function MenuPage() {
           />
         </div>
         <div className={'container-hb ' + styles.heroContent}>
-          <p className="eyebrow">Fort Lauderdale · In-store menu</p>
+          <p className="eyebrow">Fort Lauderdale · In-lounge menu</p>
           <h1 id="menu-title" className={styles.title}>The menu.</h1>
           <p className={styles.intro}>Kava, kratom teas, coffee, and something to eat.</p>
           <div className={styles.heroActions}>
@@ -52,8 +54,19 @@ export default function MenuPage() {
       </nav>
 
       <div className="container-hb">
+        <aside className={styles.happyStrip} aria-labelledby="menu-happy-hour">
+          <div>
+            <p id="menu-happy-hour" className={styles.happyLabel}>Happy hour</p>
+            <p className={styles.happyTimes}>Every day {HAPPY_HOUR_WINDOWS_TEXT} · All day {HAPPY_HOUR.allDay}</p>
+          </div>
+          <ul className={styles.happyOffers} aria-label="Happy hour offers">
+            {HAPPY_HOUR.offers.map(offer => (
+              <li key={offer.name}><span>{offer.name}</span> <strong>{offer.price}</strong></li>
+            ))}
+          </ul>
+        </aside>
         <div className={styles.utilities}>
-          <Link href="/events#happy-hour">Happy hour specials <span aria-hidden="true" className="link-arrow" /></Link>
+          <Link href="/events#happy-hour">Happy hour &amp; weekly events <span aria-hidden="true" className="link-arrow" /></Link>
           <Link href="/menu/print">Printable menu <span aria-hidden="true" className="link-arrow" /></Link>
         </div>
         <MenuSections />

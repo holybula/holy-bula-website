@@ -111,7 +111,7 @@
   font-size: clamp(2.35rem, 8.5vw, 6.45rem);
 }
 
-.venue-inner :is(#member-heading, #gathering-heading, #faq-contact-heading, #about-location-heading, #botanicals-heading) {
+.venue-inner :is(#member-heading, #gathering-heading, #events-private-heading, #faq-contact-heading, #about-location-heading, #botanicals-heading) {
   font-family: var(--inner-title);
   font-weight: 700;
   letter-spacing: -0.049em;
