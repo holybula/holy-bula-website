@@ -1,11 +1,10 @@
 import type { Metadata } from 'next'
 import EventsThisWeek from '@/components/home/EventsThisWeek'
-import HappyHourBar from '@/components/home/HappyHourBar'
 import HeroSection from '@/components/home/HeroSection'
 import LocationHours from '@/components/home/LocationHours'
-import ReviewsSection from '@/components/home/ReviewsSection'
-import RewardsTeaser from '@/components/home/RewardsTeaser'
+import StayClose from '@/components/home/StayClose'
 import TheSpace from '@/components/home/TheSpace'
+import TonightStrip from '@/components/home/TonightStrip'
 import WhatWePour from '@/components/home/WhatWePour'
 import WhosHere from '@/components/home/WhosHere'
 import { BRAND } from '@/lib/constants'
@@ -13,7 +12,7 @@ import { BUSINESS_HOURS_STRUCTURED_DATA, FORT_LAUDERDALE } from '@/lib/locations
 
 export const metadata: Metadata = {
   title: { absolute: 'Ascension | Elevate Your Circle | South Florida' },
-  description: 'Elevate your circle at Ascension, an alcohol-free South Florida lounge to work, connect, and unwind with friends. Visit us in Fort Lauderdale.',
+  description: 'Elevate your circle at Ascension, an alcohol-free South Florida lounge to work, connect, and hang out with friends. Visit us in Fort Lauderdale.',
   alternates: { canonical: '/' },
 }
 
@@ -47,14 +46,13 @@ export default function HomePage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(venue) }} />
       <main id="main-content" tabIndex={-1} className="lounge-home">
         <HeroSection />
-        <HappyHourBar />
+        <TonightStrip />
         <EventsThisWeek />
         <WhatWePour />
         <TheSpace />
         <LocationHours />
         <WhosHere />
-        <ReviewsSection />
-        <RewardsTeaser />
+        <StayClose />
       </main>
     </>
   )

@@ -12,21 +12,18 @@ export default function LocationHours({ pageMode = false }: LocationHoursProps) 
   return (
     <section
       id={pageMode ? undefined : 'locations'}
-      className={`lounge-location relative border-t border-[#d6ac76]/15 bg-[#100e10] ${pageMode ? 'pt-16 md:pt-24' : ''}`}
+      className={`visit ${pageMode ? 'visit--page' : 'visit--home'}`}
       aria-labelledby="locations-heading"
     >
       <div className="container-hb section-padding">
-        <div className="mb-8 md:mb-12">
+        <div className="visit-head">
           <p className="eyebrow">Plan your visit</p>
-          <Heading
-            id="locations-heading"
-            className="max-w-[15ch] text-[clamp(2.5rem,6vw,5.7rem)] font-normal leading-[0.98] tracking-tight"
-          >
-            Visit <em className="font-normal text-[#e6bb85]">Ascension.</em>
+          <Heading id="locations-heading" className="visit-title">
+            Visit <em>Ascension.</em>
           </Heading>
         </div>
-        <div className="grid gap-0 md:grid-cols-[0.85fr_1fr]">
-          <div className="relative min-h-64 overflow-hidden border border-[#d6ac76]/25 border-b-0 md:min-h-full md:border-b md:border-r-0">
+        <div className="visit-grid">
+          <div className="visit-photo">
             <Image
               src="/images/interior/holybula-art-4.PNG"
               alt="A pool table and framed artwork inside Ascension"

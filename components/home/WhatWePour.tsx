@@ -1,43 +1,56 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { MENU_CATEGORIES } from '@/lib/menu-data'
+import { MENU_CATEGORIES, type MenuCategory } from '@/lib/menu-data'
 import { ORDER_PATH } from '@/lib/ordering'
+
+/** Lowest in-lounge price in a category, straight from lib/menu-data. */
+function startingPrice(category: MenuCategory): number | null {
+  const prices = category.items.flatMap(item =>
+    item.price != null ? [item.price] : (item.sizes ?? []).map(size => size.price),
+  )
+  return prices.length ? Math.min(...prices) : null
+}
+
+function formatPrice(price: number) {
+  return '$' + price.toFixed(2)
+}
 
 export default function WhatWePour() {
   return (
-    <section id="menu" className="border-y border-white/10 bg-hb-black-2 section-padding" aria-labelledby="menu-heading">
-      <div className="container-hb">
-        <div className="mb-7 flex flex-wrap items-end justify-between gap-5 md:mb-11">
-          <div>
-            <p className="eyebrow">Fort Lauderdale</p>
-            <h2 id="menu-heading" className="text-display-lg">Drinks &amp; bites.</h2>
-          </div>
-          <div className="flex flex-wrap items-center gap-3">
-            <Link href="/menu" className="btn-gold">View Full Menu</Link>
-            <Link href={ORDER_PATH} className="btn-outline">Order Delivery</Link>
-          </div>
-        </div>
+    <section id="menu" className="pour" aria-labelledby="menu-heading">
+      <div className="pour-media">
+        <Image
+          src="/images/lounge/drinks-and-bites.webp"
+          alt="A shell of kava, a blue iced tea and empanadas on the Ascension bar"
+          fill
+          sizes="(max-width: 899px) 100vw, 50vw"
+          className="object-cover"
+        />
+      </div>
+      <div className="pour-body">
+        <p className="eyebrow">The menu</p>
+        <h2 id="menu-heading" className="pour-title">Drinks <em>&amp;</em> bites.</h2>
+        <p className="pour-copy">Kava by the shell, kratom teas, coffee, shakes and something to eat.</p>
 
-        <div className="pour-layout overflow-hidden border border-white/10 bg-hb-black">
-          <ul className="grid grid-cols-2 self-center px-4 py-2 sm:px-6 sm:py-4 lg:px-9" aria-label="Menu categories">
-            {MENU_CATEGORIES.map(({ id, name }) => (
-              <li key={id} className="border-b border-white/10 [&:nth-last-child(-n+2)]:border-b-0">
-                <Link href={'/menu#' + id} className="menu-preview-link">
-                  <span>{name}</span>
-                  <span aria-hidden="true" className="link-arrow" />
+        <ul className="pour-list" aria-label="Menu categories with starting prices">
+          {MENU_CATEGORIES.map(category => {
+            const from = startingPrice(category)
+            return (
+              <li key={category.id}>
+                <Link href={'/menu#' + category.id} className="pour-row">
+                  <span className="pour-name">{category.name}</span>
+                  <span className="pour-leader" aria-hidden="true" />
+                  {from != null && <span className="pour-price"><small>from</small> {formatPrice(from)}</span>}
                 </Link>
               </li>
-            ))}
-          </ul>
-          <div className="relative aspect-[7/5] min-w-0 overflow-hidden border-t border-white/10 bg-hb-black-3 md:aspect-auto md:min-h-72 md:border-l md:border-t-0">
-            <Image
-              src="/images/menu/items/blue-razz-24oz.webp"
-              alt="Blue Razz tea in an Ascension cup on the bar"
-              fill
-              sizes="(max-width: 767px) 90vw, (max-width: 1330px) 38vw, 500px"
-              className="object-cover object-center"
-            />
-          </div>
+            )
+          })}
+        </ul>
+        <p className="pour-fine">In-lounge prices. Delivery menus and prices may differ.</p>
+
+        <div className="pour-actions">
+          <Link href="/menu" className="btn-gold">View full menu</Link>
+          <Link href={ORDER_PATH} className="btn-outline">Order delivery</Link>
         </div>
       </div>
     </section>
