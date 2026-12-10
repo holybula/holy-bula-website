@@ -58,7 +58,7 @@ export default function LocationCard({
         </div>
         <div>
           <dt>Email</dt>
-          <dd><a href={'mailto:' + BRAND.email} className="break-all">{BRAND.email}</a></dd>
+          <dd><a href={'mailto:' + BRAND.email}>{BRAND.email}</a></dd>
         </div>
       </dl>
 
