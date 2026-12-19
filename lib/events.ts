@@ -19,7 +19,7 @@ export const FORT_LAUDERDALE_SCHEDULE: readonly DayEvent[] = [
 export const HAPPY_HOUR = {
   allDay: 'Monday',
   windows: [
-    { start: 10, end: 12 },
+    { start: 9, end: 12 },
     { start: 16, end: 19 },
     { start: 1, end: 3 },
   ],
