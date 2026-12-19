@@ -42,7 +42,7 @@ export const FORT_LAUDERDALE: Location = {
   },
   phone: '(585) 216-7758',
   textHref: 'sms:+15852167758',
-  hours: { opens: 10, closes: 3 },
+  hours: { opens: 9, closes: 3 },
   googleMapsUrl: 'https://www.google.com/maps?cid=10262279448070022615',
 }
 
