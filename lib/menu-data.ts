@@ -104,6 +104,16 @@ export const MENU_CATEGORIES: MenuCategory[] = [
           { label: 'Triple', price: 12.95 },
         ],
       },
+      {
+        id: 'fl-banana-kava',
+        name: 'Banana Kava',
+        description: 'Ohana Awa Fijian kava made with real bananas.',
+        sizes: [
+          { label: 'Single', price: 5.95 },
+          { label: 'Double', price: 9.95 },
+          { label: 'Triple', price: 13.95 },
+        ],
+      },
     ],
   },
   {
@@ -114,6 +124,7 @@ export const MENU_CATEGORIES: MenuCategory[] = [
       { id: 'fl-shot-kanna', name: 'Kanna', price: 6.95, addOns: [addShotToDrink] },
       { id: 'fl-shot-damiana', name: 'Damiana', price: 6.95, addOns: [addShotToDrink] },
       { id: 'fl-shot-blue-lotus', name: 'Blue Lotus', price: 6.95, addOns: [addShotToDrink] },
+      { id: 'fl-shot-ashwagandha', name: 'Ashwagandha', price: 6.95, addOns: [addShotToDrink] },
       { id: 'fl-shot-kratom-extract', name: 'Kratom Extract', price: 6.95, addOns: [addShotToDrink] },
       { id: 'fl-shot-the-fix', name: 'The Fix', price: 6.95 },
       { id: 'fl-shot-kind', name: 'Kind', price: 12 },
@@ -222,7 +233,7 @@ export const MENU_CATEGORIES: MenuCategory[] = [
     name: 'Sweets',
     description: 'Protein packed.',
     items: [
-      { id: 'fl-protein-cookies', name: 'Protein Cookies', price: 9.95 },
+      { id: 'fl-protein-cookies', name: 'Protein Cookies', price: 5.95 },
       { id: 'fl-cinnamon-buns', name: 'Cinnamon Buns', price: 9.95 },
     ],
   },
