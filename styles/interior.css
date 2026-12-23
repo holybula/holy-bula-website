@@ -165,6 +165,16 @@
   margin-top: 0.15rem;
 }
 
+.venue-inner--order .order-uber-secondary a {
+  color: var(--inner-gold);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.venue-inner--order .order-uber-secondary a:hover {
+  color: var(--inner-ivory);
+}
+
 .venue-inner .venue-mission h2 {
   color: var(--inner-gold);
   font-family: var(--inner-title);

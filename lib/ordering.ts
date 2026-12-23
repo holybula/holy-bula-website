@@ -17,6 +17,9 @@ export function getToastOnlineOrderingUrl(): string | null {
   return url.length > 0 ? url : null
 }
 
+export const UBER_EATS_URL =
+  'https://www.ubereats.com/store/ascension-kava-bar-%26-lounge/1Zt9OIFoW1mIRIr3vRkKTQ'
+
 export const DELIVERY_DISCLAIMER =
   'Delivery availability depends on your address. Delivery menus and prices may differ from our in-lounge menu.'
 

@@ -7,13 +7,14 @@ import {
   DELIVERY_DISCLAIMER,
   ORDER_PATH,
   TOAST_DELIVERY_COPY,
+  UBER_EATS_URL,
   getToastOnlineOrderingUrl,
 } from '@/lib/ordering'
 
 export const metadata: Metadata = {
   title: 'Order Delivery',
   description:
-    'Order delivery from Ascension Kava Bar & Lounge in Fort Lauderdale through Toast Online Ordering.',
+    'Order delivery from Ascension Kava Bar & Lounge in Fort Lauderdale through Toast Online Ordering. Uber Eats is another option.',
   alternates: { canonical: ORDER_PATH },
 }
 
@@ -85,6 +86,17 @@ export default function OrderPage() {
             </div>
 
             <p className="mt-5 max-w-lg text-sm leading-relaxed text-hb-off-white/75">{DELIVERY_DISCLAIMER}</p>
+            <p className="order-uber-secondary mt-4 max-w-lg text-sm leading-relaxed text-hb-off-white/70">
+              Another option:{' '}
+              <a
+                href={UBER_EATS_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Order on Uber Eats (opens in a new tab)"
+              >
+                Uber Eats
+              </a>
+            </p>
             <Link
               href="/menu"
               className="mt-2 inline-flex min-h-11 items-center text-sm font-medium text-hb-gold underline underline-offset-4 hover:text-hb-off-white"
