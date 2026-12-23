@@ -17,17 +17,6 @@ export function getToastOnlineOrderingUrl(): string | null {
   return url.length > 0 ? url : null
 }
 
-export const DELIVERY_LINKS = {
-  doordash: {
-    name: 'DoorDash',
-    href: 'https://www.doordash.com/store/ascension-kava-bar-%26-lounge-fort-lauderdale-52910017/',
-  },
-  uberEats: {
-    name: 'Uber Eats',
-    href: 'https://www.ubereats.com/store/ascension-kava-bar-%26-lounge/1Zt9OIFoW1mIRIr3vRkKTQ',
-  },
-} as const
-
 export const DELIVERY_DISCLAIMER =
   'Delivery availability depends on your address. Delivery menus and prices may differ from our in-lounge menu.'
 
@@ -35,5 +24,5 @@ export const TOAST_DELIVERY_COPY = {
   ready:
     'Open the Lounge menu on Toast and choose Delivery. A driver can bring your drinks to you.',
   pending:
-    'Toast delivery will be the main way to order from our menu. The public ordering link is not connected on this site yet. Use DoorDash or Uber Eats below until it is.',
+    'Toast delivery is the way to order from our menu. The public ordering link is not connected on this site yet.',
 } as const

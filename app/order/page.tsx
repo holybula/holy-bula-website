@@ -5,7 +5,6 @@ import { BRAND } from '@/lib/constants'
 import { FORT_LAUDERDALE } from '@/lib/locations'
 import {
   DELIVERY_DISCLAIMER,
-  DELIVERY_LINKS,
   ORDER_PATH,
   TOAST_DELIVERY_COPY,
   getToastOnlineOrderingUrl,
@@ -14,7 +13,7 @@ import {
 export const metadata: Metadata = {
   title: 'Order Delivery',
   description:
-    'Order delivery from Ascension Kava Bar & Lounge in Fort Lauderdale through Toast Online Ordering, DoorDash, or Uber Eats.',
+    'Order delivery from Ascension Kava Bar & Lounge in Fort Lauderdale through Toast Online Ordering.',
   alternates: { canonical: ORDER_PATH },
 }
 
@@ -85,27 +84,6 @@ export default function OrderPage() {
               </p>
             </div>
 
-            <p className="mt-8 text-xs font-semibold uppercase tracking-widest text-hb-gold">
-              Also available on
-            </p>
-            <ul className="mt-3 grid gap-3" aria-label="Delivery providers">
-              {Object.values(DELIVERY_LINKS).map(({ name, href }) => (
-                <li key={name}>
-                  <a
-                    href={href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`Order on ${name} (opens in a new tab)`}
-                    className="flex min-h-[5.25rem] items-center justify-between gap-4 border border-hb-gold/35 bg-hb-black px-5 py-4 text-hb-off-white transition-colors hover:border-hb-gold hover:bg-hb-black-3 sm:px-7"
-                  >
-                    <span className="font-display text-3xl leading-tight sm:text-4xl">{name}</span>
-                    <span className="flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-hb-gold">
-                      Order <span aria-hidden="true" className="link-arrow" />
-                    </span>
-                  </a>
-                </li>
-              ))}
-            </ul>
             <p className="mt-5 max-w-lg text-sm leading-relaxed text-hb-off-white/75">{DELIVERY_DISCLAIMER}</p>
             <Link
               href="/menu"
