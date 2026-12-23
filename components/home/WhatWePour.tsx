@@ -43,8 +43,8 @@ export default function WhatWePour() {
         <div className="pour-photos" aria-label="Drinks and bites from the Lounge bar">
           <figure>
             <Image
-              src="/images/menu/items/passionfruit-24oz.webp"
-              alt="Passionfruit tea in an Ascension cup on the bar"
+              src="/images/menu/items/blue-razz-24oz.webp"
+              alt="Blue razz tea in an Ascension cup on the bar"
               fill
               sizes="(max-width: 767px) 46vw, 22vw"
             />

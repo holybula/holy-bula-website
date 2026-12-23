@@ -22,7 +22,7 @@ export default function LocationCard({
   }, [location])
 
   return (
-    <div className="border border-[#d6ac76]/25 bg-[#181418] px-5 py-7 sm:p-9 lg:p-11">
+    <div className="border border-[#d6ac76]/25 bg-[#111111] px-5 py-7 sm:p-9 lg:p-11">
       <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
         <Heading className="text-[clamp(1.8rem,4vw,2.8rem)] font-normal tracking-tight">
           {location.name}

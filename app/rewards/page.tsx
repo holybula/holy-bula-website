@@ -27,7 +27,7 @@ export default function RewardsPage() {
             Join Rewards
           </a>
         </div>
-        <div className="venue-masthead-photo relative aspect-[5/4] overflow-hidden border border-[#d6ac76]/20 bg-[#1b1519]">
+        <div className="venue-masthead-photo relative aspect-[5/4] overflow-hidden border border-[#d6ac76]/20 bg-[#111111]">
           <Image
             src="/images/interior/holybula-art-3.PNG"
             alt="Framed portrait inside Ascension Lounge"
@@ -39,7 +39,7 @@ export default function RewardsPage() {
         </div>
       </section>
 
-      <section className="venue-closing-panel border-y border-[#d6ac76]/20 bg-[#1b1519]" aria-labelledby="member-heading">
+      <section className="venue-closing-panel border-y border-[#d6ac76]/20 bg-[#111111]" aria-labelledby="member-heading">
         <div className="container-hb grid items-center gap-7 py-12 sm:grid-cols-[1fr_auto] md:py-16">
           <div>
             <h2 id="member-heading" className="text-[clamp(2rem,4vw,3.8rem)] font-normal tracking-tight">

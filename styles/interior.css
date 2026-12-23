@@ -1,12 +1,12 @@
 /* Shared editorial system for the public interior routes; homepage and print stay independent. */
 .venue-inner {
-  --inner-ink: #100a17;
-  --inner-panel: #1b1025;
-  --inner-ivory: #faf0e8;
-  --inner-gold: #f0c78f;
-  --inner-line: rgb(231 196 240 / 19%);
+  --inner-ink: #070707;
+  --inner-panel: #111111;
+  --inner-ivory: #f6efe4;
+  --inner-gold: #d6ac76;
+  --inner-line: rgb(214 172 118 / 22%);
   --inner-title: var(--font-dm-sans), system-ui, sans-serif;
-  background: radial-gradient(ellipse 85% 29rem at 90% 0, #341b41 0%, transparent 85%), var(--inner-ink);
+  background: var(--inner-ink);
   color: var(--inner-ivory);
 }
 
@@ -64,14 +64,14 @@
   min-width: 0;
   border: 0;
   background: var(--inner-panel);
-  box-shadow: 0 1rem 2.5rem rgb(8 4 14 / 32%);
+  box-shadow: 0 1rem 2.5rem rgb(0 0 0 / 32%);
 }
 
 .venue-inner .venue-masthead-photo::after {
   position: absolute;
   inset: 0;
   border: 1px solid var(--inner-line);
-  background: linear-gradient(15deg, rgb(18 7 28 / 27%), transparent 48%);
+  background: linear-gradient(15deg, rgb(0 0 0 / 27%), transparent 48%);
   content: '';
   pointer-events: none;
 }
@@ -95,12 +95,12 @@
 
 .venue-inner .venue-schedule {
   border-top: 1px solid var(--inner-line);
-  background: linear-gradient(125deg, #24142f, var(--inner-ink) 68%);
+  background: var(--inner-ink);
 }
 
 .venue-inner .venue-schedule [aria-current='date'] {
   border-inline-start: 2px solid var(--inner-gold);
-  background: rgb(240 199 143 / 10%);
+  background: rgb(214 172 118 / 10%);
 }
 
 .venue-inner .venue-schedule li > p:first-of-type {
@@ -129,7 +129,7 @@
 
 .venue-inner .venue-closing-panel,
 .venue-inner--about [aria-labelledby='botanicals-heading'] {
-  background: linear-gradient(110deg, #281638, #1a1123 78%);
+  background: var(--inner-panel);
   border-color: var(--inner-line);
 }
 
@@ -150,40 +150,23 @@
   letter-spacing: -0.049em;
 }
 
-.venue-inner--order {
-  --inner-ink: #070707;
-  --inner-panel: #111111;
-  --inner-ivory: #f6efe4;
-  --inner-gold: #d6ac76;
-  --inner-line: rgb(214 172 118 / 22%);
-  background: #070707;
-}
-
 .venue-inner--order .order-toast-cta {
   width: 100%;
   min-height: 3.35rem;
   margin-top: 0.15rem;
 }
 
-.venue-inner--order [aria-label='Delivery providers'] {
-  gap: 0;
-  border-top: 1px solid var(--inner-line);
+.venue-inner--order .order-uber-secondary a {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  color: var(--inner-gold);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
 }
 
-.venue-inner--order [aria-label='Delivery providers'] a {
-  border: 0;
-  border-bottom: 1px solid var(--inner-line);
-  background: #0c0c0c;
-}
-
-.venue-inner--order [aria-label='Delivery providers'] a:hover {
-  background: #161616;
-}
-
-.venue-inner--order [aria-label='Delivery providers'] a > span:first-child {
-  font-family: var(--inner-title);
-  font-weight: 675;
-  letter-spacing: -0.045em;
+.venue-inner--order .order-uber-secondary a:hover {
+  color: var(--inner-ivory);
 }
 
 .venue-inner .venue-mission h2 {
@@ -222,7 +205,7 @@
 
 .venue-inner--events #happy-hour {
   border-color: var(--inner-line);
-  background: linear-gradient(115deg, #2a1837, var(--inner-ink) 82%);
+  background: var(--inner-panel);
 }
 
 .venue-inner--events #happy-hour-heading,
