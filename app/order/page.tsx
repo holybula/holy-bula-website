@@ -20,8 +20,8 @@ export const metadata: Metadata = {
 
 const ORDER_PHOTOS = [
   {
-    src: '/images/menu/items/passionfruit-24oz.webp',
-    alt: 'Passionfruit tea in an Ascension cup on the bar',
+    src: '/images/menu/items/blue-razz-24oz.webp',
+    alt: 'Blue razz tea in an Ascension cup on the bar',
   },
   {
     src: '/images/menu/items/sour-cherry-24oz.webp',
@@ -87,7 +87,7 @@ export default function OrderPage() {
 
             <p className="mt-5 max-w-lg text-sm leading-relaxed text-hb-off-white/75">{DELIVERY_DISCLAIMER}</p>
             <p className="order-uber-secondary mt-4 max-w-lg text-sm leading-relaxed text-hb-off-white/70">
-              Another option:{' '}
+              Toast is our preferred way to order. Also available:{' '}
               <a
                 href={UBER_EATS_URL}
                 target="_blank"

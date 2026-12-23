@@ -65,7 +65,7 @@ export default function ContactPage() {
         </div>
       </section>
 
-      <section className="venue-closing-panel border-y border-[#d6ac76]/20 bg-[#1b1519]" aria-labelledby="gathering-heading">
+      <section className="venue-closing-panel border-y border-[#d6ac76]/20 bg-[#111111]" aria-labelledby="gathering-heading">
         <div className="container-hb grid items-end gap-7 py-12 sm:grid-cols-[1fr_auto] md:py-16">
           <div>
             <h2 id="gathering-heading" className="text-[clamp(2rem,4vw,3.8rem)] font-normal tracking-tight">
