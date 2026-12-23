@@ -1,16 +1,16 @@
 export const ORDER_PATH = '/order'
 
 /**
- * Toast Online Ordering Public Link for location 377793
- * (Ascension Kava Bar & Lounge - NEW), copied from Toast Web next to
- * "Toast Tab Page". Do not change the slug.
+ * Toast Online Ordering Public Link currently used by the website.
+ * Until the new Toast location is fully switched over, this is the
+ * existing Fort Lauderdale ordering page. Do not change the slug.
  *
  * Pointing the website button at this URL does not turn ordering on.
  * Guests can place orders only after Toast Online Ordering is switched
  * to "Accept online orders" and published.
  */
 export const TOAST_ONLINE_ORDERING_URL =
-  'https://order.toasttab.com/online/ascension-kava-bar-lounge-ftl-825-north-federal-highway'
+  'https://order.toasttab.com/online/holy-bula-kava-bar-fort-lauderdale-825-north-federal-highway'
 
 export function getToastOnlineOrderingUrl(): string | null {
   const url = TOAST_ONLINE_ORDERING_URL.trim()
