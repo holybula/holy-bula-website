@@ -105,9 +105,9 @@ export const MENU_CATEGORIES: MenuCategory[] = [
         ],
       },
       {
-        id: 'fl-kava-banana',
+        id: 'fl-banana-kava',
         name: 'Banana Kava',
-        description: 'Ohana Awa Fijian kava made with real bananas',
+        description: 'Ohana Awa Fijian kava made with real bananas.',
         sizes: [
           { label: 'Single', price: 5.95 },
           { label: 'Double', price: 9.95 },
