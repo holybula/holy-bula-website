@@ -33,7 +33,7 @@ export default function MenuPage() {
           <div className={styles.heroActions}>
             <a href="#menu-categories" className="btn-gold">Browse Menu</a>
             <Link href={ORDER_PATH} className="btn-outline-gold">
-              Order Online <span aria-hidden="true" className="link-arrow" />
+              Order Delivery <span aria-hidden="true" className="link-arrow" />
             </Link>
           </div>
         </div>

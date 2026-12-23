@@ -1,6 +1,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { FORT_LAUDERDALE } from '@/lib/locations'
+import { ORDER_PATH } from '@/lib/ordering'
 
 export default function HeroSection() {
   return (
@@ -29,7 +30,7 @@ export default function HeroSection() {
               The right company brings out the best in us. Come to connect, make something happen, or just unwind with friends.
             </p>
             <div className="lounge-hero-actions">
-              <Link href="/events" className="btn-gold">See what&apos;s on <span aria-hidden="true" className="link-arrow" /></Link>
+              <Link href={ORDER_PATH} className="btn-gold">Order Delivery <span aria-hidden="true" className="link-arrow" /></Link>
               <Link href="/menu" className="btn-outline">View menu</Link>
             </div>
           </div>

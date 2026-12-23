@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import Link from 'next/link'
 import { BRAND } from '@/lib/constants'
 import { FORT_LAUDERDALE } from '@/lib/locations'
@@ -17,6 +18,21 @@ export const metadata: Metadata = {
   alternates: { canonical: ORDER_PATH },
 }
 
+const ORDER_PHOTOS = [
+  {
+    src: '/images/menu/items/passionfruit-24oz.webp',
+    alt: 'Passionfruit tea in an Ascension cup on the bar',
+  },
+  {
+    src: '/images/menu/items/blue-razz-24oz.webp',
+    alt: 'Blue Razz tea in an Ascension cup on the bar',
+  },
+  {
+    src: '/images/lounge/tea-pour.jpg',
+    alt: 'Tea being poured into a cup at the Ascension bar',
+  },
+] as const
+
 export default function OrderPage() {
   const toastOrderingUrl = getToastOnlineOrderingUrl()
 
@@ -34,6 +50,16 @@ export default function OrderPage() {
               {BRAND.nameFull}<br />
               {FORT_LAUDERDALE.address.street}
             </p>
+            <div className="venue-masthead-photo relative mt-8 aspect-[16/11] overflow-hidden md:mt-10 md:aspect-[4/5]">
+              <Image
+                src="/images/menu/items/mango-24oz.webp"
+                alt="Mango tea in an Ascension cup on the marble bar"
+                fill
+                priority
+                sizes="(max-width: 767px) 92vw, (max-width: 1023px) 42vw, 520px"
+                className="object-cover object-center"
+              />
+            </div>
           </div>
 
           <div>
@@ -45,23 +71,14 @@ export default function OrderPage() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Order delivery with Toast (opens in a new tab)"
-                  className="flex min-h-[5.25rem] items-center justify-between gap-4 border border-hb-gold/35 bg-hb-black px-5 py-4 text-hb-off-white transition-colors hover:border-hb-gold hover:bg-hb-black-3 sm:px-7"
+                  className="btn-gold order-toast-cta"
                 >
-                  <span className="font-display text-3xl leading-tight sm:text-4xl">Toast</span>
-                  <span className="flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-hb-gold">
-                    Order delivery <span aria-hidden="true" className="link-arrow" />
-                  </span>
+                  Order Delivery <span aria-hidden="true" className="link-arrow" />
                 </a>
               ) : (
-                <div
-                  className="flex min-h-[5.25rem] items-center justify-between gap-4 border border-hb-gold/35 bg-hb-black px-5 py-4 text-hb-off-white sm:px-7"
-                  aria-disabled="true"
-                >
-                  <span className="font-display text-3xl leading-tight sm:text-4xl">Toast</span>
-                  <span className="text-xs font-semibold uppercase tracking-widest text-hb-gold">
-                    Link pending
-                  </span>
-                </div>
+                <p className="btn-gold order-toast-cta" aria-disabled="true">
+                  Order Delivery
+                </p>
               )}
               <p className="mt-4 max-w-lg text-sm leading-relaxed text-hb-off-white/75">
                 {toastOrderingUrl ? TOAST_DELIVERY_COPY.ready : TOAST_DELIVERY_COPY.pending}
@@ -97,6 +114,22 @@ export default function OrderPage() {
               View the in-lounge menu
             </Link>
           </div>
+        </div>
+      </section>
+
+      <section className="border-b border-hb-gold/20 py-8 md:py-12" aria-label="Drinks from the Lounge bar">
+        <div className="container-hb grid grid-cols-3 gap-2 sm:gap-3 md:gap-4">
+          {ORDER_PHOTOS.map(photo => (
+            <figure key={photo.src} className="venue-masthead-photo relative aspect-[3/4] overflow-hidden">
+              <Image
+                src={photo.src}
+                alt={photo.alt}
+                fill
+                sizes="(max-width: 767px) 30vw, 28vw"
+                className="object-cover object-center"
+              />
+            </figure>
+          ))}
         </div>
       </section>
     </main>

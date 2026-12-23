@@ -13,8 +13,8 @@ export default function WhatWePour() {
             <h2 id="menu-heading" className="text-display-lg">Drinks &amp; bites.</h2>
           </div>
           <div className="flex flex-wrap items-center gap-3">
-            <Link href="/menu" className="btn-gold">View Full Menu</Link>
-            <Link href={ORDER_PATH} className="btn-outline">Order Delivery</Link>
+            <Link href={ORDER_PATH} className="btn-gold">Order Delivery</Link>
+            <Link href="/menu" className="btn-outline">View Full Menu</Link>
           </div>
         </div>
 

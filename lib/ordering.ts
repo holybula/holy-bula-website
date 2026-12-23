@@ -33,7 +33,7 @@ export const DELIVERY_DISCLAIMER =
 
 export const TOAST_DELIVERY_COPY = {
   ready:
-    'Open our Toast menu and choose Delivery. A driver can bring your drinks to you. Toast shows whether online orders are being accepted.',
+    'Open the Lounge menu on Toast and choose Delivery. A driver can bring your drinks to you.',
   pending:
     'Toast delivery will be the main way to order from our menu. The public ordering link is not connected on this site yet. Use DoorDash or Uber Eats below until it is.',
 } as const
