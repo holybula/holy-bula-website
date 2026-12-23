@@ -16,26 +16,33 @@ export default function MenuPage() {
   return (
     <main id="main-content" tabIndex={-1} className={styles.menuPage}>
       <section className={styles.hero} aria-labelledby="menu-title">
-        <div className={styles.heroMedia} aria-hidden="true">
-          <Image
-            src="/images/lounge/kava-and-iced-tea.webp"
-            alt=""
-            fill
-            priority
-            sizes="(max-width: 767px) 95vw, (max-width: 1023px) 43vw, 455px"
-            className={styles.heroImage}
-          />
-        </div>
         <div className={'container-hb ' + styles.heroContent}>
           <p className="eyebrow">Fort Lauderdale · In-store menu</p>
           <h1 id="menu-title" className={styles.title}>The menu.</h1>
-          <p className={styles.intro}>Kava, kratom teas, coffee, and something to eat.</p>
+          <p className={styles.intro}>Kratom teas, Fijian kava, leaf house teas, shots, and the kitchen board.</p>
           <div className={styles.heroActions}>
-            <a href="#menu-categories" className="btn-gold">Browse Menu</a>
-            <Link href={ORDER_PATH} className="btn-outline-gold">
+            <Link href={ORDER_PATH} className="btn-gold">
               Order Delivery <span aria-hidden="true" className="link-arrow" />
             </Link>
+            <a href="#lounge-menu-board" className="btn-outline-gold">See the board</a>
           </div>
+        </div>
+      </section>
+
+      <section id="lounge-menu-board" className={styles.boardSection} aria-labelledby="menu-board-heading">
+        <div className="container-hb">
+          <h2 id="menu-board-heading" className={styles.boardHeading}>Lounge TV menu</h2>
+          <figure className={styles.boardFrame}>
+            <Image
+              src="/images/menu/main-menu.png"
+              alt="Ascension Kava Bar and Lounge Fort Lauderdale TV menu board with kratom teas, Fijian kava, leaf house teas, shots, coffee, shakes, and kitchen items"
+              width={3840}
+              height={2160}
+              priority
+              sizes="(max-width: 1328px) 100vw, 1328px"
+              className={styles.boardImage}
+            />
+          </figure>
         </div>
       </section>
 

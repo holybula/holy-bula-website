@@ -12,7 +12,7 @@ const nextConfig = {
       },
       {
         source: '/images/menu/fort-lauderdale-menu.PNG',
-        destination: '/menu/print',
+        destination: '/images/menu/main-menu.png',
         permanent: true,
       },
     ]
