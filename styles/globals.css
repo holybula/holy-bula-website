@@ -3,11 +3,11 @@
 @tailwind utilities;
 
 :root {
-  --ink: #100a17;
-  --surface: #1b1025;
-  --ivory: #faf0e8;
-  --champagne: #f0c78f;
-  --muted: #cfbdcf;
+  --ink: #070707;
+  --surface: #111111;
+  --ivory: #f6efe4;
+  --champagne: #d6ac76;
+  --muted: #cbbba8;
   --nav-height: 68px;
   --container-max: 1328px;
   --container-pad: clamp(1.25rem, 5vw, 4rem);
@@ -39,7 +39,7 @@
   }
 
   p { line-height: 1.65; }
-  ::selection { background: #6a4a64; color: white; }
+  ::selection { background: #8d6546; color: #f6efe4; }
   :focus-visible { outline: 2px solid var(--champagne); outline-offset: 4px; }
 }
 
@@ -95,8 +95,8 @@
   position: fixed;
   inset: 0 0 auto;
   z-index: 100;
-  background: #100a17f5;
-  border-bottom: 1px solid #cdb6e939;
+  background: #070707f2;
+  border-bottom: 1px solid #d6ac7633;
   backdrop-filter: blur(14px);
 }
 
@@ -124,8 +124,8 @@
 }
 
 .nav-link:hover, .nav-link[aria-current='page'] { color: var(--champagne); }
-.site-nav-order { margin-inline-start: auto; min-height: 44px; white-space: nowrap; background: transparent; border-color: #f0c78f7d; color: var(--champagne); }
-.site-nav-order:hover, .site-nav-order[aria-current='page'] { background: var(--champagne); color: var(--ink); }
+.site-nav-order { margin-inline-start: auto; min-height: 44px; white-space: nowrap; background: var(--champagne); border-color: var(--champagne); color: #120e0a; }
+.site-nav-order:hover, .site-nav-order[aria-current='page'] { background: #efd0a3; color: #120e0a; }
 
 .mobile-toggle {
   display: grid;
@@ -166,7 +166,7 @@
 /* The photo has its own frame: no all-stage veil or swathe of empty black. */
 .lounge-hero {
   padding-top: var(--nav-height);
-  background: #180e22;
+  background: #070707;
 }
 
 .lounge-hero-stage {
@@ -174,7 +174,7 @@
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.18fr);
   max-width: var(--container-max);
   margin-inline: auto;
-  border-inline: 1px solid #d0b0ee30;
+  border-inline: 1px solid #d6ac7628;
 }
 
 .lounge-hero-media {
@@ -182,11 +182,11 @@
   grid-row: 1;
   position: relative;
   overflow: hidden;
-  background: #2c173e;
+  background: #111111;
   min-width: 0;
 }
 .lounge-hero-media img {
-  object-position: center 75%;
+  object-position: center 42%;
   filter: saturate(1.12) contrast(1.04) brightness(1.08);
 }
 
@@ -197,8 +197,7 @@
   align-items: center;
   min-width: 0;
   padding: clamp(3rem, 7vw, 6rem) var(--container-pad);
-  background:
-    linear-gradient(145deg, #2f1c40 0%, #1c1129 46%, #130b1c 100%);
+  background: #0b0b0b;
 }
 
 .lounge-hero-content { width: 100%; }
@@ -229,12 +228,12 @@
 .lounge-hero-description {
   max-width: 28rem;
   margin-bottom: 1.35rem;
-  color: #eadbe9;
+  color: #e8dccb;
   font-size: clamp(0.95rem, 1.32vw, 1.12rem);
   line-height: 1.52;
 }
 .lounge-hero-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
-.lounge-hero-actions .btn-outline { color: var(--ivory); border-color: #f7e9f486; }
+.lounge-hero-actions .btn-outline { color: var(--ivory); border-color: #d6ac7666; }
 .lounge-hero-address {
   display: flex;
   justify-content: space-between;
@@ -242,8 +241,8 @@
   gap: 0.15rem 1.25rem;
   flex-wrap: wrap;
   padding-block: 0.22rem;
-  border-block: 1px solid #d0b0ee30;
-  color: #ede1ea;
+  border-block: 1px solid #d6ac7628;
+  color: #e8dccb;
   font-size: 0.82rem;
 }
 .lounge-hero-address a {
@@ -255,7 +254,7 @@
 }
 .lounge-hero-address a:hover { text-decoration: underline; text-underline-offset: 4px; }
 
-.lounge-home { background: #100a17; }
+.lounge-home { background: #070707; }
 .lounge-home h2:not(#happy-hour-heading) {
   font-family: var(--font-body);
   font-weight: 780;
@@ -263,31 +262,31 @@
   line-height: 0.96;
 }
 .lounge-home section[aria-labelledby='happy-hour-heading'] {
-  background: #231432;
-  border-color: #d0b0ee30;
+  background: #0d0d0d;
+  border-color: #d6ac7628;
 }
 .lounge-home section[aria-labelledby='happy-hour-heading'] > div { padding-block: 1.15rem; }
 .lounge-home section[aria-labelledby='happy-hour-heading'] dt,
-.lounge-home section[aria-labelledby='happy-hour-heading'] dd { color: #eadbe9; }
+.lounge-home section[aria-labelledby='happy-hour-heading'] dd { color: #e8dccb; }
 .lounge-home #happy-hour-heading { font-family: var(--font-body); font-size: 1.4rem; font-weight: 760; letter-spacing: -0.055em; }
 .lounge-home .lounge-week {
-  background: #e7d8ee;
-  color: #1c1129;
+  background: #0a0a0a;
+  color: var(--ivory);
   padding-block: clamp(2.4rem, 6vw, 5.5rem);
 }
-.lounge-week h2, .lounge-week .eyebrow { color: #211331; }
-.lounge-week .btn-outline-gold { color: #211331; border-color: #61506d; }
-.lounge-week .btn-outline-gold:hover { background: #211331; color: #fff3fa; }
-.lounge-week .event-lines { border-color: #57426282; }
-.lounge-week .event-line { border-color: #57426264; }
+.lounge-week h2, .lounge-week .eyebrow { color: var(--ivory); }
+.lounge-week .btn-outline-gold { color: var(--champagne); border-color: #d6ac7680; }
+.lounge-week .btn-outline-gold:hover { background: #d6ac7615; color: var(--ivory); }
+.lounge-week .event-lines { border-color: #d6ac7638; }
+.lounge-week .event-line { border-color: #d6ac7624; }
 .lounge-week .event-line p, .lounge-week .event-line span,
-.lounge-week .event-lines + p, .lounge-week .event-lines + p a { color: #281639; }
+.lounge-week .event-lines + p, .lounge-week .event-lines + p a { color: #e8dccb; }
 .lounge-week .event-line p:first-of-type { font-weight: 750; letter-spacing: -0.025em; }
-.lounge-week .event-line[aria-current='date'] { background: #ccb5df; box-shadow: inset 3px 0 #5f427a; }
-.lounge-home #menu, .lounge-home #reviews { background: #130d1c; }
-.lounge-home #the-space, .lounge-home #rewards { background: #20132c; }
-.lounge-home .lounge-location { background: #120c1a; }
-.lounge-home #whos-here { background: #322241; }
+.lounge-week .event-line[aria-current='date'] { background: #d6ac7614; box-shadow: inset 3px 0 #d6ac76; }
+.lounge-home #menu, .lounge-home #reviews { background: #0b0b0b; }
+.lounge-home #the-space, .lounge-home #rewards { background: #101010; }
+.lounge-home .lounge-location { background: #080808; }
+.lounge-home #whos-here { background: #121212; }
 .lounge-home #whos-here h2 { font-family: var(--font-display); font-weight: 400; letter-spacing: -0.015em; font-size: clamp(3rem, 7vw, 6rem); }
 .lounge-home #whos-here .container-hb { padding-block: clamp(2.3rem, 5vw, 4.2rem); }
 /* In-flow images give every gallery frame a size even in embedded WebKit. */
@@ -300,7 +299,7 @@
 .lounge-home .lounge-photo {
   min-width: 0;
   overflow: hidden;
-  background: #1b1025;
+  background: #111111;
 }
 .lounge-home .lounge-photo img {
   display: block;
@@ -318,10 +317,31 @@
   .lounge-home .lounge-photo img { height: clamp(17rem, 28vw, 32rem); }
   .lounge-home .lounge-photo:nth-child(2) { margin-top: clamp(0.45rem, 3vw, 2.25rem); }
 }
-.lounge-footer { background: #160e20; border-color: #cdb6e943; }
+.lounge-footer { background: #090909; border-color: #d6ac7633; }
 .lounge-footer > .container-hb { padding-top: clamp(2rem, 5vw, 4.5rem); }
-.lounge-footer .footer-label { color: #ecd4fc; }
-.lounge-footer form input { background: #100a17; }
+.lounge-footer .footer-label { color: var(--champagne); }
+.lounge-footer form input { background: #070707; }
+
+.pour-photos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.55rem;
+  margin-top: 0.85rem;
+}
+.pour-photos figure {
+  position: relative;
+  overflow: hidden;
+  min-width: 0;
+  aspect-ratio: 4 / 5;
+  background: #111111;
+  border: 1px solid #d6ac7628;
+}
+.pour-photos img {
+  object-fit: cover;
+}
+@media (min-width: 768px) {
+  .pour-photos { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.75rem; }
+}
 
 .pour-layout { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); }
 
@@ -371,7 +391,7 @@
 @media (max-width: 850px) {
   .lounge-hero-stage { display: flex; flex-direction: column; border-inline: 0; }
   .lounge-hero-media { height: clamp(13.4rem, 56vw, 23rem); }
-  .lounge-hero-media img { object-position: center 77%; }
+  .lounge-hero-media img { object-position: center 46%; }
   .lounge-hero-inner { padding: 1.55rem var(--container-pad) 1.55rem; }
   .lounge-hero-kicker { font-size: 0.64rem; letter-spacing: 0.115em; margin-bottom: 0.9rem; }
   .lounge-hero-heading { font-size: clamp(3.35rem, 13.4vw, 6.65rem); line-height: 0.87; }

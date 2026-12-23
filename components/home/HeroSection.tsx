@@ -8,8 +8,8 @@ export default function HeroSection() {
       <div className="lounge-hero-stage">
         <div className="lounge-hero-media">
           <Image
-            src="/images/interior/pic_6.PNG"
-            alt="Guests gathered at the Ascension bar under violet lights"
+            src="/images/lounge/storefront-night.png"
+            alt="Ascension Kava Bar and Lounge storefront at night with the gold sign"
             fill
             priority
             sizes="(max-width: 850px) 100vw, (max-width: 1440px) 52vw, 750px"
@@ -26,7 +26,7 @@ export default function HeroSection() {
               Elevate{' '}<br />your <em>circle.</em>
             </h1>
             <p className="lounge-hero-description">
-              The right company brings out the best in us. Come to connect, make something happen, or just unwind with friends.
+              Fort Lauderdale&apos;s alcohol-free lounge for people who want a better night out. Come for the drinks, stay for the people, and leave knowing your circle.
             </p>
             <div className="lounge-hero-actions">
               <Link href="/events" className="btn-gold">See what&apos;s on <span aria-hidden="true" className="link-arrow" /></Link>

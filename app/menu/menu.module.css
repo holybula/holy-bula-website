@@ -549,29 +549,48 @@
 
 /* Photo-led editorial treatment for the online menu only. Keep printed styles untouched. */
 .menuPage {
-  --menu-ink: #100a17;
-  --menu-plum: #1b1025;
-  --menu-gold: #f0c78f;
-  --menu-line: rgb(231 196 240 / 19%);
+  --menu-ink: #070707;
+  --menu-plum: #111111;
+  --menu-gold: #d6ac76;
+  --menu-line: rgb(214 172 118 / 22%);
   --menu-title-font: var(--font-dm-sans), system-ui, sans-serif;
   background: var(--menu-ink);
 }
 
 .menuPage .hero {
-  min-height: 19.5rem;
-  padding-block: calc(var(--nav-height) + clamp(2.1rem, 6vw, 5.5rem)) clamp(1.85rem, 5vw, 4rem);
+  min-height: 0;
+  padding-block: calc(var(--nav-height) + clamp(2.1rem, 6vw, 5.5rem)) clamp(1.85rem, 5vw, 3.2rem);
   border-color: var(--menu-line);
-  background: radial-gradient(ellipse at 90% 15%, #3d2049 0%, var(--menu-plum) 62%, var(--menu-ink) 100%);
+  background: #070707;
 }
 
-.menuPage .heroMedia {
-  width: min(100%, 31rem);
+.boardSection {
+  padding-block: clamp(1.4rem, 4vw, 2.6rem) clamp(1.8rem, 4vw, 3rem);
+  border-bottom: 1px solid var(--menu-line);
+  background: #070707;
 }
 
-.menuPage .heroMedia::after {
-  background:
-    linear-gradient(90deg, #1b1025 1%, #1b1025f7 27%, #1b10257a 62%, #1b102515 100%),
-    linear-gradient(0deg, #1b1025e6 0%, #1b102500 82%);
+.boardHeading {
+  margin-bottom: 1rem;
+  color: var(--menu-gold);
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 650;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+}
+
+.boardFrame {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--menu-line);
+  background: #000;
+}
+
+.boardImage {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .menuPage .heroActions { position: relative; }
@@ -587,12 +606,12 @@
 
 .menuPage .intro {
   max-width: 30ch;
-  color: #f3e6ef;
+  color: #e8dccb;
 }
 
 .menuPage .categories {
   border-color: var(--menu-line);
-  background: #201329;
+  background: #0c0c0c;
 }
 
 .menuPage .categoryLinks {
@@ -653,22 +672,11 @@
 .menuPage .menuThumbnail,
 .menuPage .photoTileMedia {
   border-radius: 0.2rem;
-  background: #120b1b;
-}
-
-@media (max-width: 479px) {
-  .menuPage .heroMedia { width: 84%; }
-  .menuPage .heroMedia::after {
-    background: linear-gradient(90deg, #1b1025 0%, #1b1025b8 33%, #1b102538 100%), linear-gradient(0deg, #1b1025 5%, transparent 68%);
-  }
+  background: #111111;
 }
 
 @media (min-width: 768px) {
-  .menuPage .hero { min-height: clamp(22rem, 37vw, 29rem); }
-  .menuPage .heroMedia { width: min(48vw, 36rem); }
-  .menuPage .heroMedia::after {
-    background: linear-gradient(90deg, #23152e 0%, transparent 40%), linear-gradient(0deg, #1b10256b 0%, transparent 56%);
-  }
+  .menuPage .hero { min-height: 0; }
 }
 
 @media (min-width: 1120px) {

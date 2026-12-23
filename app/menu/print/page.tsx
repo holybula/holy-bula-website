@@ -26,6 +26,15 @@ export default function PrintMenuPage() {
           <p>{FORT_LAUDERDALE.address.full}</p>
         </div>
       </header>
+      <figure className={styles.boardFrame}>
+        <Image
+          src="/images/menu/main-menu.png"
+          alt="Ascension Kava Bar and Lounge Fort Lauderdale TV menu board"
+          width={3840}
+          height={2160}
+          className={styles.boardImage}
+        />
+      </figure>
       <MenuSections printable />
     </main>
   )

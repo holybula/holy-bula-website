@@ -10,9 +10,9 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        'hb-black':    '#100e10',
-        'hb-black-2':  '#171317',
-        'hb-black-3':  '#1d171d',
+        'hb-black':    '#070707',
+        'hb-black-2':  '#0d0d0d',
+        'hb-black-3':  '#141414',
         'hb-black-4':  '#251e25',
         'hb-black-5':  '#2c222c',
         'hb-black-6':  '#362a36',

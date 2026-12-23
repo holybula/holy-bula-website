@@ -150,6 +150,21 @@
   letter-spacing: -0.049em;
 }
 
+.venue-inner--order {
+  --inner-ink: #070707;
+  --inner-panel: #111111;
+  --inner-ivory: #f6efe4;
+  --inner-gold: #d6ac76;
+  --inner-line: rgb(214 172 118 / 22%);
+  background: #070707;
+}
+
+.venue-inner--order .order-toast-cta {
+  width: 100%;
+  min-height: 3.35rem;
+  margin-top: 0.15rem;
+}
+
 .venue-inner--order [aria-label='Delivery providers'] {
   gap: 0;
   border-top: 1px solid var(--inner-line);
@@ -158,11 +173,11 @@
 .venue-inner--order [aria-label='Delivery providers'] a {
   border: 0;
   border-bottom: 1px solid var(--inner-line);
-  background: rgb(18 10 26 / 70%);
+  background: #0c0c0c;
 }
 
 .venue-inner--order [aria-label='Delivery providers'] a:hover {
-  background: #2c193a;
+  background: #161616;
 }
 
 .venue-inner--order [aria-label='Delivery providers'] a > span:first-child {

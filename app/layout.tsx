@@ -39,10 +39,10 @@ export const metadata: Metadata = {
     description: 'A South Florida alcohol-free lounge. Visit us in Fort Lauderdale.',
     images: [
       {
-        url:    '/images/interior/pic_6.PNG',
-        width:  814,
-        height: 1086,
-        alt:    'Guests inside Ascension Lounge',
+        url:    '/images/lounge/storefront-night.png',
+        width:  1412,
+        height: 1114,
+        alt:    'Ascension Kava Bar and Lounge storefront at night',
       },
     ],
   },
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     card:        'summary_large_image',
     title:       'Ascension | Elevate Your Circle',
     description: 'A South Florida alcohol-free lounge. Visit us in Fort Lauderdale.',
-    images:      ['/images/interior/pic_6.PNG'],
+    images:      ['/images/lounge/storefront-night.png'],
   },
   robots: {
     index:          true,
@@ -74,7 +74,7 @@ export const viewport: Viewport = {
   width:               'device-width',
   initialScale:        1,
   maximumScale:        5,
-  themeColor:          '#100e10',
+  themeColor:          '#070707',
 }
 
 export default function RootLayout({
