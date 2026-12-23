@@ -186,7 +186,7 @@
   min-width: 0;
 }
 .lounge-hero-media img {
-  object-position: center 75%;
+  object-position: center 42%;
   filter: saturate(1.12) contrast(1.04) brightness(1.08);
 }
 
@@ -391,7 +391,7 @@
 @media (max-width: 850px) {
   .lounge-hero-stage { display: flex; flex-direction: column; border-inline: 0; }
   .lounge-hero-media { height: clamp(13.4rem, 56vw, 23rem); }
-  .lounge-hero-media img { object-position: center 77%; }
+  .lounge-hero-media img { object-position: center 46%; }
   .lounge-hero-inner { padding: 1.55rem var(--container-pad) 1.55rem; }
   .lounge-hero-kicker { font-size: 0.64rem; letter-spacing: 0.115em; margin-bottom: 0.9rem; }
   .lounge-hero-heading { font-size: clamp(3.35rem, 13.4vw, 6.65rem); line-height: 0.87; }

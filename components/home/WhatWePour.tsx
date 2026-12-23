@@ -59,8 +59,8 @@ export default function WhatWePour() {
           </figure>
           <figure>
             <Image
-              src="/images/lounge/tea-pour.jpg"
-              alt="Tea being poured into a cup at the Ascension bar"
+              src="/images/lounge/guests-at-bar.jpg"
+              alt="Guests at the Ascension bar in Fort Lauderdale"
               fill
               sizes="(max-width: 767px) 46vw, 22vw"
             />

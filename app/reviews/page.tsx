@@ -37,11 +37,11 @@ export default function ReviewsPage() {
           </div>
           <div className="venue-masthead-photo relative aspect-[5/4] overflow-hidden border border-hb-gold/25 bg-hb-black">
             <Image
-              src="/images/interior/pic_6.PNG"
-              alt="Guests gathered in the lounge under purple lights"
+              src="/images/lounge/guests-at-bar.jpg"
+              alt="Guests at the Ascension bar in Fort Lauderdale"
               fill
               sizes="(min-width: 1280px) 520px, (min-width: 768px) 45vw, 90vw"
-              className="object-cover object-[center_65%]"
+              className="object-cover object-[center_28%]"
               priority
             />
           </div>

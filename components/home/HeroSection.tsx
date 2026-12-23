@@ -9,8 +9,8 @@ export default function HeroSection() {
       <div className="lounge-hero-stage">
         <div className="lounge-hero-media">
           <Image
-            src="/images/interior/pic_6.PNG"
-            alt="Guests gathered at the Ascension bar under violet lights"
+            src="/images/lounge/storefront-night.png"
+            alt="Ascension Kava Bar and Lounge storefront at night with the gold sign"
             fill
             priority
             sizes="(max-width: 850px) 100vw, (max-width: 1440px) 52vw, 750px"

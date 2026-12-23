@@ -31,9 +31,9 @@ export default function EventsPage() {
           </div>
           <div className="venue-masthead-photo relative aspect-[4/3] w-full max-w-[22.5rem] overflow-hidden border border-hb-gold/35 md:justify-self-end">
             <Image
-              src="/images/lounge/pool-night.jpg"
-              alt="A player lining up a shot at an Ascension pool tournament in Fort Lauderdale"
-              className="object-cover object-[50%_66%]"
+              src="/images/lounge/pool-room-white-table.jpg"
+              alt="The white pool table in the Ascension pool room in Fort Lauderdale"
+              className="object-cover object-[50%_62%]"
               fill
               priority
               unoptimized
