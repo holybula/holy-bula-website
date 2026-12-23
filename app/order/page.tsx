@@ -24,12 +24,12 @@ const ORDER_PHOTOS = [
     alt: 'Passionfruit tea in an Ascension cup on the bar',
   },
   {
-    src: '/images/menu/items/blue-razz-24oz.webp',
-    alt: 'Blue Razz tea in an Ascension cup on the bar',
+    src: '/images/menu/items/sour-cherry-24oz.webp',
+    alt: 'Sour cherry tea in an Ascension cup on the bar',
   },
   {
-    src: '/images/lounge/tea-pour.jpg',
-    alt: 'Tea being poured into a cup at the Ascension bar',
+    src: '/images/menu/items/2-empanadas.webp',
+    alt: 'Two empanadas with dipping sauces on the Lounge bar',
   },
 ] as const
 
@@ -40,7 +40,7 @@ export default function OrderPage() {
     <main id="main-content" tabIndex={-1} className="venue-inner venue-inner--order">
       <section
         aria-labelledby="order-heading"
-        className="venue-masthead border-b border-hb-gold/20 bg-hb-black-2 bg-[radial-gradient(ellipse_at_top_right,#291e2b,transparent_65%)] pb-14 pt-28 md:pb-20 md:pt-36 lg:pb-28"
+        className="venue-masthead border-b border-hb-gold/20 bg-hb-black pb-14 pt-28 md:pb-20 md:pt-36 lg:pb-28"
       >
         <div className="container-hb grid items-start gap-8 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1fr)] md:items-center md:gap-12 lg:gap-20">
           <div>

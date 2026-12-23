@@ -3,7 +3,7 @@ import { COPY, REWARDS_SIGNUP_URL } from '@/lib/constants'
 
 export default function RewardsTeaser() {
   return (
-    <section id="rewards" className="border-y border-[#d6ac76]/20 bg-[#1b1519]" aria-labelledby="rewards-heading">
+    <section id="rewards" className="border-y border-[#d6ac76]/20 bg-[#101010]" aria-labelledby="rewards-heading">
       <div className="container-hb grid items-end gap-5 py-8 md:grid-cols-[1fr_auto] md:py-10">
         <div>
           <p className="eyebrow">{COPY.rewardsEyebrow}</p>

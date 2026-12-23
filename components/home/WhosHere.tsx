@@ -4,7 +4,7 @@ export default function WhosHere() {
   return (
     <section
       id="whos-here"
-      className="border-t border-[#d6ac76]/20 bg-[#1b1519]"
+      className="border-t border-[#d6ac76]/20 bg-[#121212]"
       aria-labelledby="whos-here-heading"
     >
       <div className="container-hb flex flex-col gap-6 py-8 md:flex-row md:items-center md:justify-between md:py-10">
