@@ -56,7 +56,7 @@ export default function Navbar() {
             </li>
           ))}
         </ul>
-        <Link href={ORDER_PATH} aria-current={pathname === ORDER_PATH ? 'page' : undefined} onClick={() => setOpen(false)} className="btn-gold site-nav-order">
+        <Link href={ORDER_PATH} aria-current={pathname === ORDER_PATH ? 'page' : undefined} onClick={() => setOpen(false)} className="btn-outline site-nav-order">
           Order{' '}<span className="hidden lg:inline">Delivery</span><span aria-hidden="true" className="link-arrow" />
         </Link>
         <button

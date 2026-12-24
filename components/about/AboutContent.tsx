@@ -61,7 +61,7 @@ export default function AboutContent() {
           </div>
           <div className="flex flex-wrap gap-3">
             <Link href="/locations" className="btn-gold">See opening hours</Link>
-            <a href={FORT_LAUDERDALE.googleMapsUrl} target="_blank" rel="noopener noreferrer" className="btn-outline">
+            <a href={FORT_LAUDERDALE.googleMapsDirectionsUrl} target="_blank" rel="noopener noreferrer" className="btn-outline">
               Get directions <span aria-hidden="true" className="link-arrow" />
             </a>
           </div>

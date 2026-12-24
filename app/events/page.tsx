@@ -49,7 +49,7 @@ export default function EventsPage() {
       <HappyHourBar pageMode />
 
       <div className="container-hb flex flex-wrap items-center gap-x-6 gap-y-3 py-8">
-        <a href={FORT_LAUDERDALE.googleMapsUrl} target="_blank" rel="noopener noreferrer" className="btn-gold">
+        <a href={FORT_LAUDERDALE.googleMapsDirectionsUrl} target="_blank" rel="noopener noreferrer" className="btn-gold">
           Get directions <span aria-hidden="true" className="link-arrow" />
         </a>
         <Link href="/locations" className="btn-outline">Business hours</Link>

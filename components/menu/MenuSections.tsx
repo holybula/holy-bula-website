@@ -1,12 +1,18 @@
-import { MENU_CATEGORIES } from '@/lib/menu-data'
+import { MENU_CATEGORIES, type MenuCategory } from '@/lib/menu-data'
 import { MENU_PHOTOS } from '@/lib/menu-photos'
 import MenuItemCard, { AddOns } from './MenuItemCard'
 import styles from '@/app/menu/menu.module.css'
 
-export default function MenuSections({ printable = false }: { printable?: boolean }) {
+export default function MenuSections({
+  printable = false,
+  categories = MENU_CATEGORIES,
+}: {
+  printable?: boolean
+  categories?: readonly MenuCategory[]
+}) {
   return (
     <div className={styles.sections}>
-      {MENU_CATEGORIES.map(category => {
+      {categories.map(category => {
         const titleId = category.id + '-title'
 
         return (
