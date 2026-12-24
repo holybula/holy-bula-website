@@ -1,11 +1,24 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { BUSINESS_HOURS_TEXT, FORT_LAUDERDALE } from '@/lib/locations'
+import { LOUNGE_PHOTOS } from '@/lib/photos'
 
 export default function HeroSection() {
   return (
     <section className="lounge-hero" aria-labelledby="hero-heading">
       <div className="lounge-hero-stage">
+        <div className="lounge-hero-media">
+          <div className="lounge-hero-frame">
+            <Image
+              src={LOUNGE_PHOTOS.liningUpShot.src}
+              alt={LOUNGE_PHOTOS.liningUpShot.alt}
+              fill
+              priority
+              sizes="(max-width: 850px) 155vw, 100vw"
+              className="object-cover"
+            />
+          </div>
+        </div>
         <div className="lounge-hero-inner">
           <div className="lounge-hero-content">
             <p className="eyebrow lounge-hero-kicker">
@@ -38,16 +51,6 @@ export default function HeroSection() {
               See this week&apos;s events <span aria-hidden="true" className="link-arrow" />
             </Link>
           </div>
-        </div>
-        <div className="lounge-hero-media">
-          <Image
-            src="/images/lounge/storefront-night.png"
-            alt="Ascension Lounge storefront at night with the gold sign"
-            fill
-            priority
-            sizes="(max-width: 479px) 100vw, (max-width: 850px) 100vw, (max-width: 1440px) 52vw, 750px"
-            className="object-cover"
-          />
         </div>
       </div>
     </section>

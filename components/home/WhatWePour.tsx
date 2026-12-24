@@ -59,8 +59,8 @@ export default function WhatWePour() {
           </figure>
           <figure>
             <Image
-              src="/images/lounge/guests-at-bar.jpg"
-              alt="Guests at the Ascension bar in Fort Lauderdale"
+              src="/images/lounge/santi/guest-aiming-at-cue-ball.webp"
+              alt="Guest aiming at the cue ball in front of the Ascension Lounge sign"
               fill
               sizes="(max-width: 767px) 46vw, 22vw"
             />

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import { REWARDS_MEMBER_URL, REWARDS_SIGNUP_URL } from '@/lib/constants'
+import { LOUNGE_PHOTOS } from '@/lib/photos'
 
 export const metadata: Metadata = {
   title: 'Rewards',
@@ -29,11 +30,11 @@ export default function RewardsPage() {
         </div>
         <div className="venue-masthead-photo relative aspect-[5/4] overflow-hidden border border-[#d6ac76]/20 bg-[#111111]">
           <Image
-            src="/images/interior/holybula-art-3.PNG"
-            alt="Framed portrait inside Ascension Lounge"
+            src={LOUNGE_PHOTOS.tableFromAbove.src}
+            alt={LOUNGE_PHOTOS.tableFromAbove.alt}
             fill
             sizes="(max-width: 767px) 90vw, 40vw"
-            className="object-cover object-[50%_54%]"
+            className="object-cover object-[50%_38%]"
             priority
           />
         </div>

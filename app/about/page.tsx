@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import AboutContent from '@/components/about/AboutContent'
+import { LOUNGE_PHOTOS } from '@/lib/photos'
 
 export const metadata: Metadata = {
   title: 'About',
@@ -32,12 +33,12 @@ export default function AboutPage() {
           </div>
           <div className="venue-masthead-photo relative aspect-[5/4] overflow-hidden border border-hb-gold/25 bg-hb-black md:aspect-square lg:aspect-[6/5]">
             <Image
-              src="/images/interior/holybula-art-1.PNG"
-              alt="A warmly lit painting above the lounge seating at Ascension"
+              src={LOUNGE_PHOTOS.liningUpShot.src}
+              alt={LOUNGE_PHOTOS.liningUpShot.alt}
               fill
               priority
               sizes="(min-width: 1280px) 490px, (min-width: 768px) 42vw, 90vw"
-              className="object-cover object-[center_61%]"
+              className="object-cover object-[85%_57%]"
             />
           </div>
         </div>

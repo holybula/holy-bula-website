@@ -3,6 +3,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { BRAND } from '@/lib/constants'
 import { FORT_LAUDERDALE } from '@/lib/locations'
+import { LOUNGE_PHOTOS } from '@/lib/photos'
 
 export const metadata: Metadata = {
   title: 'Contact',
@@ -55,12 +56,12 @@ export default function ContactPage() {
         </div>
         <div className="venue-masthead-photo relative min-h-64 overflow-hidden border border-[#d6ac76]/20">
           <Image
-            src="/images/interior/holybula-art-1.PNG"
-            alt="Framed artwork above the lounge seating at Ascension"
+            src={LOUNGE_PHOTOS.afterDark.src}
+            alt={LOUNGE_PHOTOS.afterDark.alt}
             fill
             priority
             sizes="(max-width: 767px) 90vw, 40vw"
-            className="object-cover object-[50%_56%]"
+            className="object-cover object-[50%_66%]"
           />
         </div>
       </section>

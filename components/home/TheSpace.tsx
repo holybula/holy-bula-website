@@ -1,35 +1,15 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { BRAND } from '@/lib/constants'
+import { LOUNGE_PHOTOS } from '@/lib/photos'
 
 const PHOTOS = [
-  {
-    src: '/images/lounge/pool-room-white-table.jpg',
-    alt: 'The white pool table in the Ascension pool room',
-    width: 1000,
-    height: 2048,
-    position: 'object-[50%_62%]',
-    sizes: '(min-width: 1280px) 450px, (min-width: 801px) 36vw, calc(100vw - 40px)',
-    unoptimized: true,
-  },
-  {
-    src: '/images/lounge/guests-at-bar.jpg',
-    alt: 'Guests at the Ascension bar in Fort Lauderdale',
-    width: 1080,
-    height: 1440,
-    position: 'object-[50%_28%]',
-    sizes: '(min-width: 1280px) 375px, (min-width: 801px) 30vw, calc(100vw - 40px)',
-    unoptimized: true,
-  },
-  {
-    src: '/images/lounge/storefront-night.png',
-    alt: 'The Ascension storefront at night with the gold sign',
-    width: 1412,
-    height: 1114,
-    position: 'object-[50%_46%]',
-    sizes: '(min-width: 1280px) 375px, (min-width: 801px) 30vw, calc(100vw - 40px)',
-    unoptimized: false,
-  },
+  { ...LOUNGE_PHOTOS.stretchingForShot, position: 'object-[62%_30%]' },
+  { ...LOUNGE_PHOTOS.aimingAtCueBall, position: 'object-[60%_40%]' },
+  { ...LOUNGE_PHOTOS.afterDark, position: 'object-[50%_62%]' },
+  { ...LOUNGE_PHOTOS.tableFromAbove, position: 'object-[50%_45%]' },
+  { ...LOUNGE_PHOTOS.liningUpShot, position: 'object-[88%_58%]' },
+  { ...LOUNGE_PHOTOS.guestsAtBar, position: 'object-[50%_28%]' },
 ] as const
 
 export default function TheSpace() {
@@ -49,16 +29,15 @@ export default function TheSpace() {
           </div>
         </div>
         <div className="lounge-photo-grid">
-          {PHOTOS.map(({ src, alt, width, height, position, sizes, unoptimized }) => (
+          {PHOTOS.map(({ src, alt, width, height, position }) => (
             <figure key={src} className="group lounge-photo">
               <Image
                 src={src}
                 alt={alt}
                 width={width}
                 height={height}
-                unoptimized={unoptimized}
                 className={'object-cover transition-transform duration-700 motion-safe:group-hover:scale-[1.025] ' + position}
-                sizes={sizes}
+                sizes="(min-width: 1328px) 400px, (min-width: 801px) 31vw, 45vw"
               />
             </figure>
           ))}

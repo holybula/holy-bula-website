@@ -2,7 +2,9 @@ import type { Metadata } from 'next'
 import EventsThisWeek from '@/components/home/EventsThisWeek'
 import HappyHourBar from '@/components/home/HappyHourBar'
 import HeroSection from '@/components/home/HeroSection'
+import ClosingVisit from '@/components/home/ClosingVisit'
 import LocationHours from '@/components/home/LocationHours'
+import NightBand from '@/components/home/NightBand'
 import ReviewsSection from '@/components/home/ReviewsSection'
 import RewardsTeaser from '@/components/home/RewardsTeaser'
 import TheSpace from '@/components/home/TheSpace'
@@ -49,12 +51,14 @@ export default function HomePage() {
         <HeroSection />
         <HappyHourBar />
         <EventsThisWeek />
+        <NightBand />
         <WhatWePour />
         <TheSpace />
         <LocationHours />
         <WhosHere />
         <ReviewsSection />
         <RewardsTeaser />
+        <ClosingVisit />
       </main>
     </>
   )

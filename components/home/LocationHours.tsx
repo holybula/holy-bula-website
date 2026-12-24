@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import { FORT_LAUDERDALE } from '@/lib/locations'
+import { LOUNGE_PHOTOS } from '@/lib/photos'
 import LocationCard from '@/components/shared/LocationCard'
 
 interface LocationHoursProps {
@@ -28,11 +29,11 @@ export default function LocationHours({ pageMode = false }: LocationHoursProps) 
         <div className="grid gap-0 md:grid-cols-[0.85fr_1fr]">
           <div className="relative min-h-64 overflow-hidden border border-[#d6ac76]/25 border-b-0 md:min-h-full md:border-b md:border-r-0">
             <Image
-              src="/images/interior/holybula-art-4.PNG"
-              alt="A pool table and framed artwork inside Ascension"
+              src={LOUNGE_PHOTOS.tableFromAbove.src}
+              alt={LOUNGE_PHOTOS.tableFromAbove.alt}
               fill
               sizes="(max-width: 767px) 90vw, 45vw"
-              className="object-cover object-[50%_62%]"
+              className="object-cover object-[50%_45%]"
               priority={pageMode}
             />
           </div>
