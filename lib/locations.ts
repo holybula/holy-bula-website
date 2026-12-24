@@ -28,6 +28,7 @@ export interface Location {
     closes: number
   }
   googleMapsUrl: string
+  googleMapsDirectionsUrl: string
 }
 
 export const FORT_LAUDERDALE: Location = {
@@ -44,6 +45,8 @@ export const FORT_LAUDERDALE: Location = {
   textHref: 'sms:+15852167758',
   hours: { opens: 9, closes: 3 },
   googleMapsUrl: 'https://www.google.com/maps?cid=10262279448070022615',
+  googleMapsDirectionsUrl:
+    'https://www.google.com/maps/dir/?api=1&destination=825+N+Federal+Hwy%2C+Fort+Lauderdale%2C+FL+33304&destination_place_id=ChIJlQVczOoB2YgR12UBQMnwao4',
 }
 
 export function formatHour(hour: number): string {

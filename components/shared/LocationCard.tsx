@@ -61,7 +61,7 @@ export default function LocationCard({
 
       <div className="flex flex-wrap items-center gap-3">
         <a
-          href={location.googleMapsUrl}
+          href={location.googleMapsDirectionsUrl}
           target="_blank"
           rel="noopener noreferrer"
           className="btn-gold"

@@ -1,48 +1,35 @@
 import type { Metadata } from 'next'
-import Image from 'next/image'
 import Link from 'next/link'
 import { MENU_CATEGORIES } from '@/lib/menu-data'
 import { ORDER_PATH } from '@/lib/ordering'
+import MenuBoard from '@/components/menu/MenuBoard'
+import MenuScrollOffset from '@/components/menu/MenuScrollOffset'
 import MenuSections from '@/components/menu/MenuSections'
 import styles from './menu.module.css'
 
 export const metadata: Metadata = {
   title: 'Menu',
-  description: 'Explore the Fort Lauderdale lounge menu for kava, kratom teas, shakes, coffee, sodas, empanadas, pizza, and sweets.',
+  description: 'Drinks and bites at Ascension Lounge in Fort Lauderdale. See in-lounge prices, sizes, and extras.',
   alternates: { canonical: '/menu' },
 }
 
+const [firstCategory, ...remainingCategories] = MENU_CATEGORIES
+
 export default function MenuPage() {
   return (
-    <main id="main-content" tabIndex={-1} className={styles.menuPage}>
+    <main id="main-content" tabIndex={-1} className={`${styles.menuPage} lounge-menu-page`}>
+      <MenuScrollOffset />
       <section className={styles.hero} aria-labelledby="menu-title">
         <div className={'container-hb ' + styles.heroContent}>
-          <p className="eyebrow">Fort Lauderdale · In-store menu</p>
-          <h1 id="menu-title" className={styles.title}>The menu.</h1>
-          <p className={styles.intro}>Kratom teas, Fijian kava, leaf house teas, shots, and the kitchen board.</p>
-          <div className={styles.heroActions}>
-            <Link href={ORDER_PATH} className="btn-gold">
-              Order Delivery <span aria-hidden="true" className="link-arrow" />
-            </Link>
-            <a href="#lounge-menu-board" className="btn-outline-gold">See the board</a>
-          </div>
-        </div>
-      </section>
-
-      <section id="lounge-menu-board" className={styles.boardSection} aria-labelledby="menu-board-heading">
-        <div className="container-hb">
-          <h2 id="menu-board-heading" className={styles.boardHeading}>Lounge TV menu</h2>
-          <figure className={styles.boardFrame}>
-            <Image
-              src="/images/menu/main-menu.png"
-              alt="Ascension Kava Bar and Lounge Fort Lauderdale TV menu board with kratom teas, Fijian kava, leaf house teas, shots, coffee, shakes, and kitchen items"
-              width={3840}
-              height={2160}
-              priority
-              sizes="(max-width: 1328px) 100vw, 1328px"
-              className={styles.boardImage}
-            />
-          </figure>
+          <h1 id="menu-title" className={styles.title}>Drinks &amp; bites</h1>
+          <p className={styles.kicker}>Fort Lauderdale · In-lounge prices</p>
+          <p className={styles.intro}>Choose a drink and size. See available extras below each drink.</p>
+          <p className={styles.headerLinks}>
+            <Link href="/events#happy-hour">Happy hour prices</Link>
+            <span aria-hidden="true"> · </span>
+            <Link href={ORDER_PATH}>Order delivery</Link>
+          </p>
+          <p className={styles.deliveryNote}>Delivery prices and availability may vary.</p>
         </div>
       </section>
 
@@ -59,11 +46,9 @@ export default function MenuPage() {
       </nav>
 
       <div className="container-hb">
-        <div className={styles.utilities}>
-          <Link href="/events#happy-hour">Happy hour specials <span aria-hidden="true" className="link-arrow" /></Link>
-          <Link href="/menu/print">Printable menu <span aria-hidden="true" className="link-arrow" /></Link>
-        </div>
-        <MenuSections />
+        {firstCategory && <MenuSections categories={[firstCategory]} />}
+        <MenuBoard />
+        {remainingCategories.length > 0 && <MenuSections categories={remainingCategories} />}
       </div>
     </main>
   )
