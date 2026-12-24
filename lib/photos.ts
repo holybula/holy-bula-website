@@ -39,3 +39,19 @@ export const LOUNGE_PHOTOS = {
     height: 1440,
   },
 } as const
+
+/** Silent loops, already trimmed before their end card. */
+export const LOUNGE_REELS = [
+  {
+    src: '/videos/lounge/pool-night-reel.mp4',
+    poster: `${DIR}pool-night-reel-poster.webp`,
+    alt: 'Guest lining up a shot on the red pool table',
+    label: 'pool night',
+  },
+  {
+    src: '/videos/lounge/pool-room-reel.mp4',
+    poster: `${DIR}pool-room-reel-poster.webp`,
+    alt: 'Three guests around a pool table at Ascension Lounge',
+    label: 'pool room',
+  },
+] as const
