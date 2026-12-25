@@ -1,7 +1,9 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
+import ReviewsSection from '@/components/home/ReviewsSection'
 import { FORT_LAUDERDALE } from '@/lib/locations'
+import { LOUNGE_PHOTOS } from '@/lib/photos'
 
 export const metadata: Metadata = {
   title: 'Guest Reviews',
@@ -37,16 +39,17 @@ export default function ReviewsPage() {
           </div>
           <div className="venue-masthead-photo relative aspect-[5/4] overflow-hidden border border-hb-gold/25 bg-hb-black">
             <Image
-              src="/images/lounge/guests-at-bar.jpg"
-              alt="Guests at the Ascension bar in Fort Lauderdale"
+              src={LOUNGE_PHOTOS.afterDark.src}
+              alt={LOUNGE_PHOTOS.afterDark.alt}
               fill
               sizes="(min-width: 1280px) 520px, (min-width: 768px) 45vw, 90vw"
-              className="object-cover object-[center_28%]"
+              className="object-cover object-[50%_57%]"
               priority
             />
           </div>
         </div>
       </section>
+      <ReviewsSection pageMode />
     </main>
   )
 }

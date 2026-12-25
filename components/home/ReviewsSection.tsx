@@ -1,25 +1,49 @@
 import Link from 'next/link'
+import Stars from '@/components/shared/Stars'
 import { FORT_LAUDERDALE } from '@/lib/locations'
+import { FEATURED_REVIEW, GOOGLE_RATING, GUEST_REVIEWS, REVIEW_HEADLINE, type GuestReview } from '@/lib/reviews'
 
-export default function ReviewsSection() {
+function Quote({ review, featured = false }: { review: GuestReview; featured?: boolean }) {
   return (
-    <section id="reviews" className="border-t border-[#d6ac76]/20 bg-[#0b0b0b]" aria-labelledby="reviews-heading">
-      <div className="container-hb grid items-center gap-5 py-8 md:grid-cols-[1fr_auto] md:py-10">
-        <div>
-          <h2 id="reviews-heading" className="text-[clamp(2rem,4vw,3.8rem)] font-normal tracking-tight">
-            Guest reviews
-          </h2>
-          <p className="mt-4 max-w-lg text-base text-[#e1d6ca]">
-            See what guests have shared about their visits to Ascension Fort Lauderdale.
-          </p>
+    <figure className={featured ? 'review-quote review-quote--featured rise' : 'review-quote'}>
+      <span className="review-mark" aria-hidden="true">“</span>
+      <Stars rating={review.rating} />
+      <blockquote>{review.text}</blockquote>
+      <figcaption>{review.name} <span>· via Google · {review.date}</span></figcaption>
+    </figure>
+  )
+}
+
+export default function ReviewsSection({ pageMode = false }: { pageMode?: boolean }) {
+  return (
+    <section id="reviews" className="lounge-reviews" aria-labelledby="guest-reviews-heading">
+      <div className="container-hb">
+        <div className="reviews-lockup rise">
+          <div>
+            <p className="eyebrow">{pageMode ? '' : '02 · '}5-star reviews from our guests</p>
+            <h2 id="guest-reviews-heading">“{REVIEW_HEADLINE.text}”</h2>
+            <p className="reviews-headline-by">{REVIEW_HEADLINE.name} · via Google</p>
+          </div>
+          <div className="reviews-score">
+            <p className="reviews-score-number">{GOOGLE_RATING.value}</p>
+            <div>
+              <Stars rating={GOOGLE_RATING.value} />
+              <p>{GOOGLE_RATING.count} Google reviews</p>
+            </div>
+          </div>
         </div>
-        <div className="flex flex-wrap items-center gap-3">
-          <Link href="/reviews" className="btn-gold">
-            Read Reviews
-          </Link>
-          <a href={FORT_LAUDERDALE.googleMapsUrl} target="_blank" rel="noopener noreferrer" className="btn-outline-gold">
-            View on Google
+
+        <Quote review={FEATURED_REVIEW} featured />
+        {/* Focusable so keyboard users can scroll the row on phones. */}
+        <div className="reviews-grid" role="region" aria-label="More guest reviews" tabIndex={0}>
+          {GUEST_REVIEWS.map(review => <Quote key={review.name} review={review} />)}
+        </div>
+
+        <div className="reviews-actions">
+          <a href={FORT_LAUDERDALE.googleMapsUrl} target="_blank" rel="noopener noreferrer" className="btn-gold">
+            Read all reviews on Google
           </a>
+          {!pageMode && <Link href="/reviews" className="btn-outline">More reviews</Link>}
         </div>
       </div>
     </section>

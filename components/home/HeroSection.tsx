@@ -1,22 +1,41 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import Stars from '@/components/shared/Stars'
 import { BUSINESS_HOURS_TEXT, FORT_LAUDERDALE } from '@/lib/locations'
+import { LOUNGE_PHOTOS } from '@/lib/photos'
+import { GOOGLE_RATING } from '@/lib/reviews'
 
 export default function HeroSection() {
   return (
     <section className="lounge-hero" aria-labelledby="hero-heading">
       <div className="lounge-hero-stage">
+        <div className="lounge-hero-media">
+          <div className="lounge-hero-frame">
+            <Image
+              src={LOUNGE_PHOTOS.liningUpShot.src}
+              alt={LOUNGE_PHOTOS.liningUpShot.alt}
+              fill
+              priority
+              sizes="(max-width: 850px) 155vw, 100vw"
+              className="object-cover"
+            />
+          </div>
+        </div>
         <div className="lounge-hero-inner">
           <div className="lounge-hero-content">
             <p className="eyebrow lounge-hero-kicker">
               <span className="h-px w-6 bg-hb-gold" aria-hidden="true" />
-              Ascension Lounge · Fort Lauderdale
+              South Florida&apos;s hottest non-alcoholic lounge &amp; bar
             </p>
             <h1 id="hero-heading" className="lounge-hero-heading">
-              Botanical teas, pool and late nights.
+              Elevate Your <em>Circle.</em>
             </h1>
+            <a href="#reviews" className="rating-chip">
+              <Stars rating={GOOGLE_RATING.value} />
+              <span>{GOOGLE_RATING.value} · {GOOGLE_RATING.count} Google reviews</span>
+            </a>
             <p className="lounge-hero-description">
-              Meet over tea and coffee by day. Come back for pool and an alcohol-free night out.
+              Work and lock in by day. Pool, music and good company by night.
             </p>
             <p className="lounge-hero-visit">
               <strong>{FORT_LAUDERDALE.address.street}</strong>
@@ -39,16 +58,7 @@ export default function HeroSection() {
             </Link>
           </div>
         </div>
-        <div className="lounge-hero-media">
-          <Image
-            src="/images/lounge/storefront-night.png"
-            alt="Ascension Lounge storefront at night with the gold sign"
-            fill
-            priority
-            sizes="(max-width: 479px) 100vw, (max-width: 850px) 100vw, (max-width: 1440px) 52vw, 750px"
-            className="object-cover"
-          />
-        </div>
+        <a href="#day-to-night" className="hero-scroll" aria-label="Scroll to day and night"><span aria-hidden="true" /></a>
       </div>
     </section>
   )

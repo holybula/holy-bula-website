@@ -40,6 +40,12 @@ export const COPY = {
   rewardsCTA: 'Join Rewards',
 } as const
 
+/** What the drinks do, in Ford's words. The only place these claims live, so they can be changed in one edit. */
+export const DRINK_COPY = {
+  day: 'Your coffee replacement by day. Our drinks give you clean energy and focus, so you can open the laptop, lock in and get it done, next to people building something of their own.',
+  night: 'On the back end, by night, it gives you a social boost that lifts your mood. Euphoric and relaxed, while you stay in full control. No alcohol, no hangover. Laptops close, the music comes up and the pool tables fill.',
+} as const
+
 export const REWARDS_SIGNUP_URL =
   'https://www.toasttab.com/holy-bula-kava-bar-fort-lauderdale-825-north-federal-highway/rewardsSignup'
 

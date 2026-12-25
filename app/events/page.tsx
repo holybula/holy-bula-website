@@ -4,10 +4,11 @@ import Link from 'next/link'
 import EventsThisWeek from '@/components/home/EventsThisWeek'
 import HappyHourBar from '@/components/home/HappyHourBar'
 import { FORT_LAUDERDALE } from '@/lib/locations'
+import { LOUNGE_PHOTOS } from '@/lib/photos'
 
 export const metadata: Metadata = {
   title: 'Events',
-  description: 'Weekly events and happy hour at Ascension in Fort Lauderdale. See the schedule for pool, FIFA, Friday Night Party, Football & Free Pizza, and more.',
+  description: 'Weekly events and happy hour at Ascension in Fort Lauderdale. See the schedule for doubles and singles pool, $2 shells, Friday Night Party and the Break & Run Tournament.',
   alternates: { canonical: '/events' },
 }
 
@@ -31,12 +32,12 @@ export default function EventsPage() {
           </div>
           <div className="venue-masthead-photo relative aspect-[4/3] w-full max-w-[22.5rem] overflow-hidden border border-hb-gold/35 md:justify-self-end">
             <Image
-              src="/images/lounge/pool-room-white-table.jpg"
-              alt="The white pool table in the Ascension pool room in Fort Lauderdale"
-              className="object-cover object-[50%_62%]"
+              src={LOUNGE_PHOTOS.aimingAtCueBall.src}
+              alt={LOUNGE_PHOTOS.aimingAtCueBall.alt}
+              className="object-cover object-[50%_42%]"
               fill
               priority
-              unoptimized
+              sizes="(min-width: 768px) 360px, 90vw"
             />
           </div>
         </div>
