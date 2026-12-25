@@ -46,6 +46,31 @@ export const DRINK_COPY = {
   night: 'On the back end, by night, it gives you a social boost that lifts your mood. Euphoric and relaxed, while you stay in full control. No alcohol, no hangover. Laptops close, the music comes up and the pool tables fill.',
 } as const
 
+/** How each drink tends to feel. Keep it non-medical: no health claims, and keep the note with it. */
+export const EFFECTS_COPY = {
+  title: 'The effects',
+  intro: 'Good company and a drink that suits the moment, from your first work session to your last game of pool.',
+  drinks: [
+    {
+      id: 'kava-effects',
+      name: 'Kava',
+      feel: 'Calm, social, at ease',
+      body: 'Shoulders drop, conversation comes easily and your mood gets a gentle lift. It is a relaxed way to unwind with friends, with no alcohol and no hangover.',
+    },
+    {
+      id: 'kratom-effects',
+      name: 'Kratom',
+      feel: 'Your pace, your pour',
+      body: 'Reach for it in place of your usual coffee.',
+      servings: [
+        { label: 'Lighter serving', feel: 'Leans toward clean focus and smooth, alert energy, without the jitters.' },
+        { label: 'Heavier serving', feel: 'Leans more relaxed and mellow, for settling in and staying comfortable.' },
+      ],
+    },
+  ],
+  note: 'Effects vary by person and serving size. New here? Ask at the bar and start light.',
+} as const
+
 export const REWARDS_SIGNUP_URL =
   'https://www.toasttab.com/holy-bula-kava-bar-fort-lauderdale-825-north-federal-highway/rewardsSignup'
 
