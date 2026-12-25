@@ -8,7 +8,7 @@ import { LOUNGE_PHOTOS } from '@/lib/photos'
 
 export const metadata: Metadata = {
   title: 'Events',
-  description: 'Weekly events and happy hour at Ascension in Fort Lauderdale. See the schedule for pool, FIFA, Friday Night Party, Football & Free Pizza, and more.',
+  description: 'Weekly events and happy hour at Ascension in Fort Lauderdale. See the schedule for doubles and singles pool, $2 shells, Friday Night Party and the Break & Run Tournament.',
   alternates: { canonical: '/events' },
 }
 

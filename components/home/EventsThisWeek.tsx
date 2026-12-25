@@ -14,7 +14,7 @@ export default function EventsThisWeek({ pageMode = false }: EventsThisWeekProps
   const [today, setToday] = useState<number | null>(null)
 
   useEffect(() => {
-    const updateToday = () => setToday((getVenueClock().day + 6) % 7)
+    const updateToday = () => setToday(getVenueClock().day)
     updateToday()
     const interval = window.setInterval(updateToday, 60_000)
     return () => window.clearInterval(interval)
@@ -44,8 +44,8 @@ export default function EventsThisWeek({ pageMode = false }: EventsThisWeekProps
 
           <div>
             <ul className="event-lines border-t border-hb-gold-border">
-              {FORT_LAUDERDALE_SCHEDULE.map((event, index) => {
-                const isToday = index === today
+              {FORT_LAUDERDALE_SCHEDULE.map(event => {
+                const isToday = event.weekday === today
 
                 return (
                   <li
@@ -58,9 +58,11 @@ export default function EventsThisWeek({ pageMode = false }: EventsThisWeekProps
                       {isToday && <span className="text-xs text-white/70">Today</span>}
                     </div>
                     <p className="text-base font-medium leading-snug text-hb-white sm:text-lg">{event.name}</p>
-                    <p className="mt-1 text-sm leading-snug text-white/70 sm:mt-0 sm:text-right">
-                      {event.time}
-                    </p>
+                    {event.detail && (
+                      <p className="mt-1 text-sm leading-snug text-white/70 sm:mt-0 sm:text-right">
+                        {event.detail}
+                      </p>
+                    )}
                   </li>
                 )
               })}

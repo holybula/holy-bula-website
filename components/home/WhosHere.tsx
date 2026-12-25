@@ -24,7 +24,8 @@ export default function WhosHere() {
             The Circle.
           </h2>
           <div className="mt-5 max-w-2xl text-sm leading-relaxed text-[#e1d6ca] sm:text-base">
-            <p>What starts here can go beyond a night out: a new friend, an idea worth building, or someone in your corner.</p>
+            <p>Come in alone and you won&apos;t stay that way. People here trade advice, teach each other, talk, chill, play pool and get competitive. Regulars turn into friends, and friends push each other to grow.</p>
+            <p className="mt-3 font-medium text-hb-off-white">The goal is simple: you leave better than you came in.</p>
             <Link href="/about#mission" className="mt-2 inline-flex min-h-11 items-center text-hb-gold underline underline-offset-4">What we&apos;re about</Link>
           </div>
         </div>

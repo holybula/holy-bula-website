@@ -23,13 +23,13 @@ export default function HeroSection() {
           <div className="lounge-hero-content">
             <p className="eyebrow lounge-hero-kicker">
               <span className="h-px w-6 bg-hb-gold" aria-hidden="true" />
-              Ascension Lounge · Fort Lauderdale
+              South Florida&apos;s hottest non-alcoholic lounge &amp; bar
             </p>
             <h1 id="hero-heading" className="lounge-hero-heading">
-              Botanical teas, pool and late nights.
+              Elevate Your Circle.
             </h1>
             <p className="lounge-hero-description">
-              Meet over tea and coffee by day. Come back for pool and an alcohol-free night out.
+              Work and lock in by day. Pool, music and good company by night. The kind of place you can come every single day and never get sick of.
             </p>
             <p className="lounge-hero-visit">
               <strong>{FORT_LAUDERDALE.address.street}</strong>

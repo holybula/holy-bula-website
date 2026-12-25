@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import DayToNight from '@/components/home/DayToNight'
 import EventsThisWeek from '@/components/home/EventsThisWeek'
 import HappyHourBar from '@/components/home/HappyHourBar'
 import HeroSection from '@/components/home/HeroSection'
@@ -15,7 +16,7 @@ import { BUSINESS_HOURS_STRUCTURED_DATA, FORT_LAUDERDALE } from '@/lib/locations
 
 export const metadata: Metadata = {
   title: { absolute: 'Ascension | Elevate Your Circle | South Florida' },
-  description: 'Elevate your circle at Ascension, an alcohol-free South Florida lounge to work, connect, and unwind with friends. Visit us in Fort Lauderdale.',
+  description: 'Elevate your circle at South Florida’s hottest non-alcoholic lounge and bar. Work by day, pool and good company by night. Open daily in Fort Lauderdale.',
   alternates: { canonical: '/' },
 }
 
@@ -49,6 +50,7 @@ export default function HomePage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(venue) }} />
       <main id="main-content" tabIndex={-1} className="lounge-home">
         <HeroSection />
+        <DayToNight />
         <HappyHourBar />
         <EventsThisWeek />
         <NightBand />

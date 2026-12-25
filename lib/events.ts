@@ -1,19 +1,20 @@
 import { FORT_LAUDERDALE, getVenueClock, isOpenNow } from './locations'
 
 export interface DayEvent {
+  /** 0 = Sunday, matching getVenueClock().day. Not every day has an event. */
+  weekday: number
   day: string
   name: string
-  time: string
+  detail?: string
 }
 
 export const FORT_LAUDERDALE_SCHEDULE: readonly DayEvent[] = [
-  { day: 'Monday', name: 'All-Day Happy Hour', time: 'All day' },
-  { day: 'Tuesday', name: 'Doubles Pool', time: '10 PM' },
-  { day: 'Wednesday', name: '$2 Shells All Day', time: 'All day' },
-  { day: 'Thursday', name: 'FIFA Tournament', time: '9:30 PM' },
-  { day: 'Friday', name: 'Friday Night Party', time: 'All night' },
-  { day: 'Saturday', name: 'Singles Pool', time: '10 PM' },
-  { day: 'Sunday', name: 'Football & Free Pizza', time: '1 PM' },
+  { weekday: 1, day: 'Monday', name: 'All-Day Happy Hour' },
+  { weekday: 2, day: 'Tuesday', name: 'Doubles Pool' },
+  { weekday: 3, day: 'Wednesday', name: '$2 Shells All Day', detail: '20th Century Music' },
+  { weekday: 5, day: 'Friday', name: 'Friday Night Party', detail: '2000s Music' },
+  { weekday: 6, day: 'Saturday', name: 'Singles Pool' },
+  { weekday: 0, day: 'Sunday', name: 'Break & Run Tournament', detail: 'Tickets Available' },
 ]
 
 export const HAPPY_HOUR = {
