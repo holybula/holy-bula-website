@@ -38,6 +38,12 @@ export const LOUNGE_PHOTOS = {
     width: 1000,
     height: 2048,
   },
+  packedRoom: {
+    src: '/images/lounge/packed-room.webp',
+    alt: 'A full house at Ascension Lounge, with guests along the bar and in the lounge seating',
+    width: 690,
+    height: 816,
+  },
   guestsAtBar: {
     src: '/images/lounge/guests-at-bar.jpg',
     alt: 'Guests at the Ascension bar in Fort Lauderdale',

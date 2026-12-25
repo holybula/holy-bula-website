@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { EFFECTS_COPY } from '@/lib/constants'
 import { FORT_LAUDERDALE } from '@/lib/locations'
 
 export default function AboutContent() {
@@ -48,6 +49,32 @@ export default function AboutContent() {
               </dd>
             </div>
           </dl>
+
+          <div id="effects" className="mt-12 scroll-mt-28 md:mt-16">
+            <h3 className="text-[clamp(1.8rem,4vw,2.8rem)] font-normal leading-tight">{EFFECTS_COPY.title}</h3>
+            <p className="mt-3 max-w-2xl text-base leading-relaxed text-hb-off-white/80 md:text-lg">{EFFECTS_COPY.intro}</p>
+            <div className="mt-7 grid gap-4 md:grid-cols-2 md:gap-6">
+              {EFFECTS_COPY.drinks.map(drink => (
+                <article key={drink.id} aria-labelledby={drink.id} className="border border-hb-gold/25 bg-hb-black p-6 md:p-8">
+                  <h4 id={drink.id} className="font-body text-sm font-semibold text-hb-gold">{drink.name}</h4>
+                  <p className="mt-2 font-display text-[clamp(1.6rem,3vw,2.2rem)] leading-tight">{drink.feel}</p>
+                  <p className="mt-4 text-base leading-relaxed text-hb-off-white/80">{drink.body}</p>
+                  {'servings' in drink && (
+                    <dl className="mt-5 grid gap-4 border-t border-hb-gold/25 pt-5 sm:grid-cols-2 sm:gap-6">
+                      {drink.servings.map(serving => (
+                        <div key={serving.label}>
+                          <dt className="text-sm font-semibold text-hb-off-white">{serving.label}</dt>
+                          <dd className="mt-1 text-base leading-relaxed text-hb-off-white/80">{serving.feel}</dd>
+                        </div>
+                      ))}
+                    </dl>
+                  )}
+                </article>
+              ))}
+            </div>
+            <p className="mt-5 text-sm text-hb-off-white/70">{EFFECTS_COPY.note}</p>
+          </div>
+
           <Link href="/menu" className="btn-outline mt-8">View the menu</Link>
         </div>
       </section>
