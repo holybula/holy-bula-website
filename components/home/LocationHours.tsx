@@ -18,7 +18,7 @@ export default function LocationHours({ pageMode = false }: LocationHoursProps) 
     >
       <div className="container-hb section-padding">
         <div className="mb-8 md:mb-12">
-          <p className="eyebrow">Plan your visit</p>
+          <p className="eyebrow">{pageMode ? '' : '07 · '}Plan your visit</p>
           <Heading
             id="locations-heading"
             className="max-w-[15ch] text-[clamp(2.5rem,6vw,5.7rem)] font-normal leading-[0.98] tracking-tight"

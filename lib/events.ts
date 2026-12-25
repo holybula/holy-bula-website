@@ -17,6 +17,12 @@ export const FORT_LAUDERDALE_SCHEDULE: readonly DayEvent[] = [
   { weekday: 0, day: 'Sunday', name: 'Break & Run Tournament', detail: 'Tickets Available' },
 ]
 
+/** The night in progress: until closing time, the small hours belong to the day before. */
+export function getScheduleDay(now = new Date()): number {
+  const { day, hour } = getVenueClock(now)
+  return hour < FORT_LAUDERDALE.hours.closes ? (day + 6) % 7 : day
+}
+
 export const HAPPY_HOUR = {
   allDay: 'Monday',
   windows: [

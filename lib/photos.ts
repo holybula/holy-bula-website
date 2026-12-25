@@ -32,6 +32,12 @@ export const LOUNGE_PHOTOS = {
     width: 1537,
     height: 2048,
   },
+  quietTable: {
+    src: '/images/lounge/pool-room-white-table.jpg',
+    alt: 'The white pool table in the Lounge before the evening crowd',
+    width: 1000,
+    height: 2048,
+  },
   guestsAtBar: {
     src: '/images/lounge/guests-at-bar.jpg',
     alt: 'Guests at the Ascension bar in Fort Lauderdale',

@@ -67,6 +67,7 @@ export default function LoungeReel({ src, poster, alt, label }: LoungeReelProps)
           </button>
         </>
       )}
+      <figcaption>{label}</figcaption>
     </figure>
   )
 }

@@ -37,20 +37,21 @@ export default function LocationCard({
           </p>
         )}
       </div>
-      <address className="mt-3 text-sm not-italic leading-relaxed text-[#e1d6ca] sm:text-base">
-        {location.address.street}<br />
-        {location.address.city}, {location.address.state} {location.address.zip}
-      </address>
-
-      <div className="my-6 border-y border-[#d6ac76]/20 py-5">
-        <p className="mb-3 text-xs font-semibold uppercase tracking-[0.15em] text-[#d6ac76]">
-          Business hours
-        </p>
-        <dl className="flex flex-wrap justify-between gap-x-4 text-sm text-[#e1d6ca] sm:text-base">
-          <dt>Daily</dt>
-          <dd>{BUSINESS_HOURS_TEXT}</dd>
-        </dl>
-      </div>
+      <dl className="concierge-rows">
+        <div>
+          <dt>Address</dt>
+          <dd>
+            <address className="not-italic">
+              {location.address.street}<br />
+              {location.address.city}, {location.address.state} {location.address.zip}
+            </address>
+          </dd>
+        </div>
+        <div>
+          <dt>Hours</dt>
+          <dd>Daily {BUSINESS_HOURS_TEXT}</dd>
+        </div>
+      </dl>
 
       <Link
         href="/events#happy-hour"

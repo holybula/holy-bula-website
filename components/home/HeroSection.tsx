@@ -1,7 +1,9 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import Stars from '@/components/shared/Stars'
 import { BUSINESS_HOURS_TEXT, FORT_LAUDERDALE } from '@/lib/locations'
 import { LOUNGE_PHOTOS } from '@/lib/photos'
+import { GOOGLE_RATING } from '@/lib/reviews'
 
 export default function HeroSection() {
   return (
@@ -26,10 +28,14 @@ export default function HeroSection() {
               South Florida&apos;s hottest non-alcoholic lounge &amp; bar
             </p>
             <h1 id="hero-heading" className="lounge-hero-heading">
-              Elevate Your Circle.
+              Elevate Your <em>Circle.</em>
             </h1>
+            <a href="#reviews" className="rating-chip">
+              <Stars rating={GOOGLE_RATING.value} />
+              <span>{GOOGLE_RATING.value} · {GOOGLE_RATING.count} Google reviews</span>
+            </a>
             <p className="lounge-hero-description">
-              Work and lock in by day. Pool, music and good company by night. The kind of place you can come every single day and never get sick of.
+              Work and lock in by day. Pool, music and good company by night.
             </p>
             <p className="lounge-hero-visit">
               <strong>{FORT_LAUDERDALE.address.street}</strong>
@@ -52,6 +58,7 @@ export default function HeroSection() {
             </Link>
           </div>
         </div>
+        <a href="#day-to-night" className="hero-scroll" aria-label="Scroll to day and night"><span aria-hidden="true" /></a>
       </div>
     </section>
   )

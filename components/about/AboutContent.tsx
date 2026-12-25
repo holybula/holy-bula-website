@@ -31,9 +31,9 @@ export default function AboutContent() {
         </div>
       </section>
 
-      <section className="border-y border-hb-gold/20 bg-hb-black-2" aria-labelledby="botanicals-heading">
+      <section className="border-y border-hb-gold/20 bg-hb-black-2" aria-labelledby="kava-kratom-heading">
         <div className="container-hb section-padding">
-          <h2 id="botanicals-heading" className="text-display-md font-normal">Kava and kratom</h2>
+          <h2 id="kava-kratom-heading" className="text-display-md font-normal">Kava and kratom</h2>
           <dl className="mt-8 grid gap-8 md:grid-cols-2 md:gap-12">
             <div id="kava" className="border-t border-hb-gold/40 pt-5">
               <dt className="text-lg font-semibold text-hb-gold">Kava</dt>

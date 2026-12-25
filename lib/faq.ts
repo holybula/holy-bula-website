@@ -16,7 +16,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     id: 'what-is-kratom',
     question: 'What is kratom?',
-    answer: 'Kratom is a botanical from a Southeast Asian tree. We serve kratom teas at the lounge.',
+    answer: 'Kratom comes from the leaves of a Southeast Asian tree. We serve kratom teas at the lounge.',
   },
   {
     id: 'need-kava',

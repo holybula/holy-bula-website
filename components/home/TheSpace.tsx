@@ -8,8 +8,8 @@ export default function TheSpace() {
     <section id="the-space" className="border-y border-white/10 bg-hb-black-2 section-padding" aria-labelledby="space-heading">
       <div className="lounge-reels container-hb">
         <div className="lounge-reels-copy">
-          <p className="eyebrow">Inside Ascension</p>
-          <h2 id="space-heading" className="text-display-lg">The Lounge.</h2>
+          <p className="eyebrow">06 · Inside Ascension</p>
+          <h2 id="space-heading" className="text-display-lg">The <em>Lounge.</em></h2>
           <div className="mt-6 flex flex-wrap gap-3">
             <Link href="/about" className="btn-outline">About Ascension</Link>
             <a href={BRAND.instagramUrl} target="_blank" rel="noopener noreferrer" className="btn-outline-gold">

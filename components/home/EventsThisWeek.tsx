@@ -3,8 +3,7 @@
 import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import { BRAND } from '@/lib/constants'
-import { FORT_LAUDERDALE_SCHEDULE } from '@/lib/events'
-import { getVenueClock } from '@/lib/locations'
+import { FORT_LAUDERDALE_SCHEDULE, getScheduleDay } from '@/lib/events'
 
 interface EventsThisWeekProps {
   pageMode?: boolean
@@ -14,7 +13,7 @@ export default function EventsThisWeek({ pageMode = false }: EventsThisWeekProps
   const [today, setToday] = useState<number | null>(null)
 
   useEffect(() => {
-    const updateToday = () => setToday(getVenueClock().day)
+    const updateToday = () => setToday(getScheduleDay())
     updateToday()
     const interval = window.setInterval(updateToday, 60_000)
     return () => window.clearInterval(interval)
@@ -32,9 +31,9 @@ export default function EventsThisWeek({ pageMode = false }: EventsThisWeekProps
             <h2 id="weekly-schedule-heading" className="sr-only">Weekly schedule</h2>
           ) : (
             <div className="lg:pt-3">
-              <p className="eyebrow">Every week in Fort Lauderdale</p>
+              <p className="eyebrow">03 · The programme</p>
               <h2 id="weekly-schedule-heading" className="text-display-lg font-normal">
-                The weekly lineup.
+                The weekly <em>lineup.</em>
               </h2>
               <Link href="/events" className="btn-outline-gold mt-6">
                 Explore events <span aria-hidden="true" className="link-arrow" />
@@ -51,17 +50,15 @@ export default function EventsThisWeek({ pageMode = false }: EventsThisWeekProps
                   <li
                     key={event.day}
                     aria-current={isToday ? 'date' : undefined}
-                    className={`event-line grid grid-cols-[5.65rem_minmax(0,1fr)] items-baseline gap-x-3 border-b border-white/10 px-3 py-4 sm:grid-cols-[8rem_minmax(0,1fr)_auto] sm:px-5 sm:py-5 ${isToday ? 'bg-hb-gold-dim' : ''}`}
+                    className="event-line"
                   >
-                    <div className="row-span-2 flex flex-col items-start gap-1 sm:row-span-1">
-                      <span className="text-sm text-hb-gold">{event.day}</span>
-                      {isToday && <span className="text-xs text-white/70">Today</span>}
-                    </div>
-                    <p className="text-base font-medium leading-snug text-hb-white sm:text-lg">{event.name}</p>
+                    <p className="event-day">
+                      {event.day}
+                      {isToday && <span className="event-tonight">Tonight</span>}
+                    </p>
+                    <p className="event-name">{event.name}</p>
                     {event.detail && (
-                      <p className="mt-1 text-sm leading-snug text-white/70 sm:mt-0 sm:text-right">
-                        {event.detail}
-                      </p>
+                      <p className="event-detail">{event.detail}</p>
                     )}
                   </li>
                 )

@@ -103,11 +103,6 @@
   background: rgb(214 172 118 / 10%);
 }
 
-.venue-inner .venue-schedule li > p:first-of-type {
-  font-weight: 650;
-  letter-spacing: -0.018em;
-}
-
 .venue-inner--locations > section {
   border: 0;
   padding-top: var(--nav-height);
@@ -123,12 +118,8 @@
   background: var(--inner-panel);
 }
 
-.venue-inner--locations address + div {
-  border-color: var(--inner-line);
-}
-
 .venue-inner .venue-closing-panel,
-.venue-inner--about [aria-labelledby='botanicals-heading'] {
+.venue-inner--about [aria-labelledby='kava-kratom-heading'] {
   background: var(--inner-panel);
   border-color: var(--inner-line);
 }
@@ -144,7 +135,7 @@
   font-size: clamp(2.35rem, 8.5vw, 6.45rem);
 }
 
-.venue-inner :is(#member-heading, #gathering-heading, #faq-contact-heading, #about-location-heading, #botanicals-heading) {
+.venue-inner :is(#member-heading, #gathering-heading, #faq-contact-heading, #about-location-heading, #kava-kratom-heading) {
   font-family: var(--inner-title);
   font-weight: 700;
   letter-spacing: -0.049em;

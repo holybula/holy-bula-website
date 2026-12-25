@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
+import ReviewsSection from '@/components/home/ReviewsSection'
 import { FORT_LAUDERDALE } from '@/lib/locations'
 import { LOUNGE_PHOTOS } from '@/lib/photos'
 
@@ -48,6 +49,7 @@ export default function ReviewsPage() {
           </div>
         </div>
       </section>
+      <ReviewsSection pageMode />
     </main>
   )
 }
