@@ -141,6 +141,7 @@
   letter-spacing: -0.049em;
 }
 
+.venue-inner--about [aria-labelledby='kava-kratom-heading'] h3,
 .venue-inner--about .kava-kratom-effects h4 {
   font-family: var(--font-body);
 }

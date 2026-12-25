@@ -34,37 +34,56 @@ export default function AboutContent() {
       <section className="border-y border-hb-gold/20 bg-hb-black-2" aria-labelledby="kava-kratom-heading">
         <div className="container-hb section-padding">
           <h2 id="kava-kratom-heading" className="text-display-md font-normal">Kava and kratom</h2>
-          <dl className="mt-8 grid gap-8 md:grid-cols-2 md:gap-12">
-            <div id="kava" className="border-t border-hb-gold/40 pt-5">
-              <dt className="text-lg font-semibold text-hb-gold">Kava</dt>
-              <dd className="mt-2 max-w-md text-base leading-relaxed text-hb-off-white/80">
-                The traditional South Pacific drink is made from the root of the kava plant. At Ascension, we serve it by the shell.
-              </dd>
-            </div>
-            <div id="kratom" className="border-t border-hb-gold/40 pt-5">
-              <dt className="text-lg font-semibold text-hb-gold">Kratom</dt>
-              <dd className="mt-2 max-w-md text-base leading-relaxed text-hb-off-white/80">
-                Kratom comes from the leaves of a Southeast Asian tree. At the bar, you&apos;ll find kratom teas alongside coffee, sodas, and other alcohol-free drinks.
-              </dd>
-            </div>
-          </dl>
+          <p className="mt-5 max-w-3xl text-base leading-relaxed text-hb-off-white/80 md:text-lg">
+            These are the two pours that make Ascension feel different from a coffee shop by day and a bar by night. Both are alcohol-free. One is a South Pacific root drink served by the shell. The other is a Southeast Asian leaf tea that many guests use as a coffee replacement.
+          </p>
+          <div className="mt-8 grid gap-8 md:grid-cols-2 md:gap-12">
+            <article id="kava" className="border-t border-hb-gold/40 pt-5">
+              <h3 className="text-lg font-semibold text-hb-gold">Kava</h3>
+              <div className="mt-3 grid max-w-xl gap-3 text-base leading-relaxed text-hb-off-white/80">
+                <p>
+                  Kava comes from the root of the kava plant, a traditional South Pacific drink that island communities have shared for generations around conversation, welcome, and winding down together.
+                </p>
+                <p>
+                  At Ascension, the root is prepared with water and served by the shell — single, double, or triple. Banana Kava is Ohana Awa Fijian kava made with real bananas. It is poured at the bar as an easy evening drink when the laptops close and the room turns social.
+                </p>
+                <p>
+                  Guests choose kava when they want a non-alcoholic way to hang out: something to sip with friends, stay present, and head home without a next-day hangover.
+                </p>
+              </div>
+            </article>
+            <article id="kratom" className="border-t border-hb-gold/40 pt-5">
+              <h3 className="text-lg font-semibold text-hb-gold">Kratom</h3>
+              <div className="mt-3 grid max-w-xl gap-3 text-base leading-relaxed text-hb-off-white/80">
+                <p>
+                  Kratom comes from the leaves of a Southeast Asian tree. At the Lounge, those leaves are prepared as tea and served in 12 oz and 24 oz cups, with flavors like mango, passionfruit, sour cherry, and more.
+                </p>
+                <p>
+                  Kratom tea sits on the menu beside coffee, sodas, and other alcohol-free drinks. A lot of regulars order it in place of a second coffee: flavorful, easy to sip through a work session, and still a lounge drink after dark.
+                </p>
+                <p>
+                  It is a strong fit for Ascension&apos;s coffee-replacement, work-and-hangout rhythm — clean enough for the afternoon, and still at home when the music comes up.
+                </p>
+              </div>
+            </article>
+          </div>
 
           <div className="kava-kratom-effects mt-12 border-t border-hb-gold/20 pt-10" aria-labelledby="kava-kratom-effects-heading">
             <p className="eyebrow">Effects</p>
             <h3 id="kava-kratom-effects-heading" className="text-display-sm font-normal">How a serving can feel at the lounge</h3>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-hb-off-white/80">
-              Guests come in for a coffee replacement by day and an easy hang by night. This is the feeling people often come back for.
+              Guests come in for calm focus and smooth energy by day, then easy socializing and relaxed evening comfort by night. This is the feeling people often come back for.
             </p>
             <div className="mt-8 grid gap-8 md:grid-cols-2 md:gap-12">
               <div className="border-t border-hb-gold/40 pt-5">
                 <h4 className="text-lg font-semibold text-hb-gold">Kava</h4>
-                <p className="mt-2 max-w-md text-base leading-relaxed text-hb-off-white/80">
+                <p className="mt-2 max-w-xl text-base leading-relaxed text-hb-off-white/80">
                   Kava brings calm, grounded relaxation, easy socializing, and a smooth lift in mood. It is a way to unwind without alcohol, and without next-day grogginess.
                 </p>
               </div>
               <div className="border-t border-hb-gold/40 pt-5">
                 <h4 className="text-lg font-semibold text-hb-gold">Kratom</h4>
-                <p className="mt-2 max-w-md text-base leading-relaxed text-hb-off-white/80">
+                <p className="mt-2 max-w-xl text-base leading-relaxed text-hb-off-white/80">
                   Lighter servings are for clean focus, smooth energy without coffee jitters, and productive flow. Richer servings settle into relaxed, mellow evening comfort.
                 </p>
               </div>
