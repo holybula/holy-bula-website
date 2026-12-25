@@ -135,10 +135,14 @@
   font-size: clamp(2.35rem, 8.5vw, 6.45rem);
 }
 
-.venue-inner :is(#member-heading, #gathering-heading, #faq-contact-heading, #about-location-heading, #kava-kratom-heading) {
+.venue-inner :is(#member-heading, #gathering-heading, #faq-contact-heading, #about-location-heading, #kava-kratom-heading, #kava-kratom-effects-heading) {
   font-family: var(--inner-title);
   font-weight: 700;
   letter-spacing: -0.049em;
+}
+
+.venue-inner--about .kava-kratom-effects h4 {
+  font-family: var(--font-body);
 }
 
 .venue-inner--order .order-toast-cta {

@@ -32,11 +32,11 @@ export const LOUNGE_PHOTOS = {
     width: 1537,
     height: 2048,
   },
-  quietTable: {
-    src: '/images/lounge/pool-room-white-table.jpg',
-    alt: 'The white pool table in the Lounge before the evening crowd',
-    width: 1000,
-    height: 2048,
+  lockInDaytime: {
+    src: '/images/lock-in-daytime.jpg',
+    alt: 'Bartender at the Ascension bar while guests gather by the pool table in front of the sunlit front windows',
+    width: 2048,
+    height: 2731,
   },
   guestsAtBar: {
     src: '/images/lounge/guests-at-bar.jpg',

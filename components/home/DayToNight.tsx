@@ -4,7 +4,7 @@ import { BUSINESS_HOURS_TEXT } from '@/lib/locations'
 import { LOUNGE_PHOTOS } from '@/lib/photos'
 
 const MOODS = [
-  { id: 'day', label: 'By day', title: 'Lock in.', body: DRINK_COPY.day, photo: LOUNGE_PHOTOS.quietTable },
+  { id: 'day', label: 'By day', title: 'Lock in.', body: DRINK_COPY.day, photo: LOUNGE_PHOTOS.lockInDaytime },
   { id: 'night', label: 'By night', title: 'Let go.', body: DRINK_COPY.night, photo: LOUNGE_PHOTOS.afterDark },
 ] as const
 

@@ -48,6 +48,32 @@ export default function AboutContent() {
               </dd>
             </div>
           </dl>
+
+          <div className="kava-kratom-effects mt-12 border-t border-hb-gold/20 pt-10" aria-labelledby="kava-kratom-effects-heading">
+            <p className="eyebrow">Effects</p>
+            <h3 id="kava-kratom-effects-heading" className="text-display-sm font-normal">How a serving can feel at the lounge</h3>
+            <p className="mt-4 max-w-2xl text-base leading-relaxed text-hb-off-white/80">
+              Guests come in for a coffee replacement by day and an easy hang by night. This is the feeling people often come back for.
+            </p>
+            <div className="mt-8 grid gap-8 md:grid-cols-2 md:gap-12">
+              <div className="border-t border-hb-gold/40 pt-5">
+                <h4 className="text-lg font-semibold text-hb-gold">Kava</h4>
+                <p className="mt-2 max-w-md text-base leading-relaxed text-hb-off-white/80">
+                  Kava brings calm, grounded relaxation, easy socializing, and a smooth lift in mood. It is a way to unwind without alcohol, and without next-day grogginess.
+                </p>
+              </div>
+              <div className="border-t border-hb-gold/40 pt-5">
+                <h4 className="text-lg font-semibold text-hb-gold">Kratom</h4>
+                <p className="mt-2 max-w-md text-base leading-relaxed text-hb-off-white/80">
+                  Lighter servings are for clean focus, smooth energy without coffee jitters, and productive flow. Richer servings settle into relaxed, mellow evening comfort.
+                </p>
+              </div>
+            </div>
+            <p className="mt-8 max-w-2xl text-sm leading-relaxed text-hb-off-white/60">
+              Individual experiences vary by person and serving size.
+            </p>
+          </div>
+
           <Link href="/menu" className="btn-outline mt-8">View the menu</Link>
         </div>
       </section>
