@@ -6,7 +6,7 @@ import { LOUNGE_PHOTOS } from '@/lib/photos'
 
 export const metadata: Metadata = {
   title: 'About',
-  description: 'Get to know Ascension, a South Florida alcohol-free lounge. Visit our Fort Lauderdale spot for a drink, a work session, or a night out.',
+  description: 'Get to know Ascension, a South Florida alcohol-free lounge. Learn how we serve kava and kratom, then visit our Fort Lauderdale spot for a drink, a work session, or a night out.',
   alternates: { canonical: 'https://www.ascensionlounge.com/about' },
 }
 
