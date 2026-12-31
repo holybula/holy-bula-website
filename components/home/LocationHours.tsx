@@ -9,6 +9,7 @@ interface LocationHoursProps {
 
 export default function LocationHours({ pageMode = false }: LocationHoursProps) {
   const Heading = pageMode ? 'h1' : 'h2'
+  const photo = pageMode ? LOUNGE_PHOTOS.packedRoom : LOUNGE_PHOTOS.tableFromAbove
 
   return (
     <section
@@ -29,11 +30,11 @@ export default function LocationHours({ pageMode = false }: LocationHoursProps) 
         <div className="grid gap-0 md:grid-cols-[0.85fr_1fr]">
           <div className="relative min-h-64 overflow-hidden border border-[#d6ac76]/25 border-b-0 md:min-h-full md:border-b md:border-r-0">
             <Image
-              src={LOUNGE_PHOTOS.tableFromAbove.src}
-              alt={LOUNGE_PHOTOS.tableFromAbove.alt}
+              src={photo.src}
+              alt={photo.alt}
               fill
               sizes="(max-width: 767px) 90vw, 45vw"
-              className="object-cover object-[50%_45%]"
+              className={`object-cover ${pageMode ? 'object-[50%_60%]' : 'object-[50%_45%]'}`}
               priority={pageMode}
             />
           </div>
