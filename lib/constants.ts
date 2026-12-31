@@ -47,10 +47,10 @@ export const DRINK_COPY = {
 } as const
 
 export const REWARDS_SIGNUP_URL =
-  'https://www.toasttab.com/holy-bula-kava-bar-fort-lauderdale-825-north-federal-highway/rewardsSignup'
+  'https://www.toasttab.com/ascension-kava-bar-lounge-ftl-825-north-federal-highway/rewardsSignup'
 
 export const REWARDS_MEMBER_URL =
-  'https://www.toasttab.com/holy-bula-kava-bar-fort-lauderdale-825-north-federal-highway/rewards'
+  'https://www.toasttab.com/ascension-kava-bar-lounge-ftl-825-north-federal-highway/rewards'
 
 export const GOLD_GRADIENT_TEXT = {
   WebkitTextFillColor: 'transparent',

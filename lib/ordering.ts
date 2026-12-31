@@ -10,7 +10,7 @@ export const ORDER_PATH = '/order'
  * to "Accept online orders" and published.
  */
 export const TOAST_ONLINE_ORDERING_URL =
-  'https://order.toasttab.com/online/holy-bula-kava-bar-fort-lauderdale-825-north-federal-highway'
+  'https://order.toasttab.com/online/ascension-kava-bar-lounge-ftl-825-north-federal-highway'
 
 export function getToastOnlineOrderingUrl(): string | null {
   const url = TOAST_ONLINE_ORDERING_URL.trim()
