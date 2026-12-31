@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next'
 import { DM_Sans, Instrument_Serif, Cinzel } from 'next/font/google'
 import Navbar from '@/components/layout/Navbar'
 import Footer from '@/components/layout/Footer'
+import QuickActions from '@/components/layout/QuickActions'
 import { isMaintenanceMode } from '@/lib/maintenance'
 import '../styles/globals.css'
 import '../styles/interior.css'
@@ -40,7 +41,7 @@ export const metadata: Metadata = {
     description: 'A South Florida alcohol-free lounge. Visit us in Fort Lauderdale.',
     images: [
       {
-        url:    '/images/lounge/storefront-night.png',
+        url:    '/images/lounge/storefront-night-share.jpg',
         width:  1412,
         height: 1114,
         alt:    'Ascension Kava Bar and Lounge storefront at night',
@@ -51,7 +52,7 @@ export const metadata: Metadata = {
     card:        'summary_large_image',
     title:       'Ascension | Elevate Your Circle',
     description: 'A South Florida alcohol-free lounge. Visit us in Fort Lauderdale.',
-    images:      ['/images/lounge/storefront-night.png'],
+    images:      ['/images/lounge/storefront-night-share.jpg'],
   },
   robots: {
     index:          true,
@@ -99,6 +100,7 @@ export default function RootLayout({
             <Navbar />
             {children}
             <Footer />
+            <QuickActions />
           </>
         )}
       </body>

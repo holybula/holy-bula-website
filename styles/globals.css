@@ -154,6 +154,28 @@
 .site-nav-order .link-arrow { display: none; }
 .mobile-navigation [aria-current='page'] { color: var(--champagne); }
 
+/* Phone action bar. It sits below the header layer, so the open site menu covers it. */
+.quick-actions { display: none; }
+@media (max-width: 767px) {
+  .quick-actions {
+    position: fixed;
+    inset: auto 0 0;
+    z-index: 90;
+    display: grid;
+    grid-template-columns: 1fr 1.25fr 1fr 1fr;
+    padding-bottom: env(safe-area-inset-bottom);
+    background: #070707;
+    border-top: 1px solid #d6ac7660;
+  }
+  .quick-actions a { display: grid; place-items: center; min-height: 54px; font-size: 0.875rem; font-weight: 600; color: var(--ivory); }
+  .quick-actions a + a { border-left: 1px solid #ffffff1a; }
+  .quick-actions [aria-current='page'] { color: var(--champagne); }
+  .quick-actions .quick-actions-order { background: var(--champagne); color: var(--ink); }
+  .quick-actions a:focus-visible { outline: 2px solid var(--ivory); outline-offset: -4px; }
+  .lounge-footer { padding-bottom: calc(55px + env(safe-area-inset-bottom)); }
+}
+@media print { .quick-actions { display: none; } }
+
 .skip-link {
   position: fixed;
   z-index: 101;
