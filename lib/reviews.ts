@@ -11,10 +11,10 @@ export interface GuestReview {
 }
 
 export const GOOGLE_RATING = {
-  value: 4.8,
-  count: 199,
-  source: 'https://www.bulafy.com/bar/ascension-kava-bar-and-lounge-fort-lauderdale-fl',
-  dateChecked: '2026-12-24',
+  value: 4.9,
+  count: 226,
+  source: 'https://www.google.com/maps?cid=10262279448070022615',
+  dateChecked: '2026-12-31',
 } as const
 
 /** Word for word from Isabella p's review below. */
