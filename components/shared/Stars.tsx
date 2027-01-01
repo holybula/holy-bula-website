@@ -1,7 +1,7 @@
 const STAR = '50,3 62,38 98,38 69,60 80,95 50,74 20,95 31,60 2,38 38,38'
 const STEP = 112
 
-/** Five gold stars. A rating of 4.8 fills the fifth star to 80%. */
+/** Five gold stars. A rating of 4.9 fills the fifth star to 90%. */
 export default function Stars({ rating = 5, className = '' }: { rating?: number; className?: string }) {
   const whole = Math.floor(rating)
   const filledWidth = whole * STEP + (rating - whole) * 100
